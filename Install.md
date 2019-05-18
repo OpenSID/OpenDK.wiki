@@ -41,6 +41,8 @@ Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti da
 
 ![data-desa](https://user-images.githubusercontent.com/249563/57965164-94cb8f80-7994-11e9-9f23-c9843966e27a.jpg)
 
+4. Sesudah file-file di atas diubah, compress kembali ke dalam file OpenDK-master.zip, untuk diunggah ke hosting.
+
 ### Unggah OpenDK ke hosting
 
 1. Buka cPanel di hosting anda.
