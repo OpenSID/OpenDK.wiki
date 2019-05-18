@@ -1,8 +1,22 @@
-### Install di cPanel shared hosting
+## Install di cPanel shared hosting
 
 https://dev.to/asapabedi/deploying-laravel-5-applications-on-shared-hosting-without-the-use-of-ssh--16a6
 
+### Unduh OpenDK
+
 Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. File OpenDK-master.zip akan terunduh.
+
+### Siapkan Data Kecamatan anda
+
+Ekstrak OpenDK-master.zip
+
+Cari folder `database/seeds`. Di dalam folder it ubah file berikut dan ganti data yang ada dengan data kecamatan anda:
+
+1. `database/seeds/DasProfilTableSeeder.php`
+2. `database/seeds/DasDataUmumTableSeeder.php`
+3. `database/seeds/DasDataDesaTableSeeder.php`
+
+### Unggah OpenDK ke hosting
 
 Buka cPanel di hosting anda.
 
@@ -42,12 +56,14 @@ $app = require_once __DIR__.'/../opendk/bootstrap/app.php';
 
 sesuai dengan nama folder tempat file OpenDK di-ekstraksi
 
-Buat database untuk OpenDK di cPanel.
+### Siapkan database untuk OpenDK
 
-Di cPanel gunakan Mysql Database Wizard untuk membuat database dan user. Kemudian assign user ke database dengan memberikan all privileges. Catat username dan password yang  digunakan.
+Di cPanel gunakan Mysql Database Wizard untuk membuat database dan user. Kemudian assign user ke database dengan memberikan all privileges. Catat nama database, username dan password yang digunakan.
+
+### Install
 
 Buat file `.env`.
 
 Hapus file `storage/installed`.
 
-
+Ubah isi .env
