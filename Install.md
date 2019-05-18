@@ -42,3 +42,12 @@ $app = require_once __DIR__.'/../opendk/bootstrap/app.php';
 
 sesuai dengan nama folder tempat file OpenDK di-ekstraksi
 
+Buat database untuk OpenDK di cPanel.
+
+Di cPanel gunakan Mysql Database Wizard untuk membuat database dan user. Kemudian assign user ke database dengan memberikan all privileges. Catat username dan password yang  digunakan.
+
+Buat file `.env`.
+
+Hapus file `storage/installed`.
+
+
