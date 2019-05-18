@@ -1,5 +1,7 @@
 ## Install di cPanel shared hosting
 
+OpenDK saat ini diinstall per kecamatan. Sebelum mulai, siapkan dulu data kecamatan anda, termasuk profil, data umum dan daftar desa di kecamatan anda.
+
 ### Unduh OpenDK
 
 Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. File `OpenDK-master.zip` akan terunduh.
@@ -10,9 +12,34 @@ Ekstrak `OpenDK-master.zip`
 
 Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti data yang ada dengan data kecamatan anda:
 
-1. `database/seeds/DasProfilTableSeeder.php`
-2. `database/seeds/DasDataUmumTableSeeder.php`
-3. `database/seeds/DasDataDesaTableSeeder.php`
+1. `database/seeds/DasProfilTableSeeder.php` - Ubah file ini untuk mengisi data profil kecamatan anda. Tidak semua data perlu diisi. Yang harus diisi adalah data berikut. Data lainnya dapat diubah di form isian OpenDK.
+```
+                'id' => 1,
+                'provinsi_id' => '11',
+                'kabupaten_id' => '1107',
+                'kecamatan_id' => '1107062',
+```
+
+![data-profil](https://user-images.githubusercontent.com/249563/57965165-94cb8f80-7994-11e9-881b-2677306f506d.jpg)
+
+
+2. `database/seeds/DasDataUmumTableSeeder.php` - Ubah file ini untuk mengisi data umum kecamatan anda. Tidak semua data perlu diisi. Yang harus diisi adalah data berikut. Data lainnya dapat diubah di form isian OpenDK.
+```
+                'id' => 1,
+                'profil_id' => 1,
+                'kecamatan_id' => '1107062',
+```
+
+![data-umum](https://user-images.githubusercontent.com/249563/57965166-95642600-7994-11e9-9601-4e501b0aaf07.jpg)
+
+3. `database/seeds/DasDataDesaTableSeeder.php` - Ubah file ini untuk mengisi daftar desa di kecamatan anda. Tidak semua data perlu diisi. Yang harus diisi adalah data berikut untuk setiap desa. Data lainnya dapat diubah di form isian OpenDK.
+```
+                'id' => 1,
+                'desa_id' => ' 110706200',
+                'kecamatan_id' => '1107062',
+```
+
+![data-desa](https://user-images.githubusercontent.com/249563/57965164-94cb8f80-7994-11e9-9f23-c9843966e27a.jpg)
 
 ### Unggah OpenDK ke hosting
 
