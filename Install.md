@@ -1,7 +1,5 @@
 ## Install di cPanel shared hosting
 
-https://dev.to/asapabedi/deploying-laravel-5-applications-on-shared-hosting-without-the-use-of-ssh--16a6
-
 ### Unduh OpenDK
 
 Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. File OpenDK-master.zip akan terunduh.
@@ -62,8 +60,24 @@ Di cPanel gunakan Mysql Database Wizard untuk membuat database dan user. Kemudia
 
 ### Install
 
-Buat file `.env`.
+1. Buat file `.env`.
+2. Hapus file `storage/installed` kalau ada.
+3. Di browser anda, buka url aplikasi anda, `demo.opendk.my.id`.
+4. Installer akan otomatis terbuka. Klik _Cek Kebutuhan`.
+![dk-installer-1](https://user-images.githubusercontent.com/249563/57964574-744b0780-798b-11e9-964f-8667472c8636.jpg)
+5. Periksa semua _Kebutuhan Server_ terpenuhi (hijau). Klik _Cek Hak Akses_.
+![dk-installer-2](https://user-images.githubusercontent.com/249563/57964575-744b0780-798b-11e9-8594-9a57de6ba132.jpg)
+6. Periksa semua _Hak Akses_ terpenuhi (hijau). Klik _Konfigurasi Lingkungan_.
+![dk-installer-3](https://user-images.githubusercontent.com/249563/57964576-744b0780-798b-11e9-8b1a-97f94c75cd49.jpg)
+7. Pilih _Classic Text Editor_.
+![dk-installer-4 1](https://user-images.githubusercontent.com/249563/57964661-deb07780-798c-11e9-962c-43a8cc3fcaff.jpg)
+8. Di _Classic Environment Editor_, ubah teks untuk file `.env` seperti ditunjukkan di gambar berikut. Setelah menyimpan file `.env`, klik _Simpan dan Pasang` untuk menjalankan install.
+![dk-installer-4](https://user-images.githubusercontent.com/249563/57964577-74e39e00-798b-11e9-93e2-9e589ed3c0d0.jpg)
+9. Tampilan berikut menunjukkan install telah berhasil. Klik _Klik disini untuk keluar_ untuk membuka OpenDK.
+![dk-installer-5](https://user-images.githubusercontent.com/249563/57964578-74e39e00-798b-11e9-842c-30ff4b7a1170.jpg)
+![dk-installer-6](https://user-images.githubusercontent.com/249563/57964579-757c3480-798b-11e9-8a43-e408cc2734c7.jpg)
 
-Hapus file `storage/installed`.
 
-Ubah isi .env
+### Baca Juga
+
+* https://dev.to/asapabedi/deploying-laravel-5-applications-on-shared-hosting-without-the-use-of-ssh--16a6
