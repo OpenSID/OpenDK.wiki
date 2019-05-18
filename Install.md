@@ -21,7 +21,7 @@ Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti da
 ![cpanel](https://user-images.githubusercontent.com/249563/57964911-b32f8c00-7990-11e9-9dc1-c1c2eb984a84.jpg)
 
 2. Klik _File Manager_
-3. Klik _Upload_. Unggah `OpenDK-master.zip` ke root directory – bukan ke `public_html`.
+3. Klik _Upload_. Unggah `OpenDK-master.zip` ke root directory, tidak ke folder `public_html`.
 4. Extract `OpenDK-master.zip` ke folder `opendk`. Hasil di cPanel _File Manager_ akan seperti berikut:
 
 ![file-manager](https://user-images.githubusercontent.com/249563/57964912-b32f8c00-7990-11e9-8206-928d9f66866c.jpg)
