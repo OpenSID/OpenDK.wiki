@@ -8,7 +8,7 @@ Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. Fi
 
 Ekstrak OpenDK-master.zip
 
-Cari folder `database/seeds`. Di dalam folder it ubah file berikut dan ganti data yang ada dengan data kecamatan anda:
+Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti data yang ada dengan data kecamatan anda:
 
 1. `database/seeds/DasProfilTableSeeder.php`
 2. `database/seeds/DasDataUmumTableSeeder.php`
@@ -16,21 +16,20 @@ Cari folder `database/seeds`. Di dalam folder it ubah file berikut dan ganti dat
 
 ### Unggah OpenDK ke hosting
 
-Buka cPanel di hosting anda.
+1. Buka cPanel di hosting anda.
 
 [Screenshot cPanel]
 
-Klik 'File Manager'
+2. Klik _File Manager_
 
-Klik 'Upload`
-
-Unggah OpenDK-master.zip ke root directory – bukan ke public_html.
-
-Extract OpenDK-master.zip ke folder `opendk`. Hasil di cPanel file manager akan seperti berikut:
+3. Klik _Upload_. Unggah `OpenDK-master.zip` ke root directory – bukan ke `public_html`.
+4. Extract `OpenDK-master.zip` ke folder `opendk`. Hasil di cPanel file manager akan seperti berikut:
 
 [screenshot cPanel File manager]
 
-Buka folder opendk dan pindahkan (MOVE) semua file di dalam folder `public` ke folder `public_html`. Hapus folder `public` yang sekarang seharusnya sudah kosong.
+5. Buka folder `opendk` dan pindahkan (MOVE) semua file di dalam folder `public` ke folder `public_html`. Hapus folder `public` yang sekarang seharusnya sudah kosong.
+
+### Ubah file `index.php`
 
 Masuk ke folder `public_html` dan cari file `index.php`. Klik-kanan pada file itu dan pilih `Code Edit` dari menu.
 
@@ -52,7 +51,9 @@ require __DIR__.'/../opendk/vendor/autoload.php';
 $app = require_once __DIR__.'/../opendk/bootstrap/app.php';
 ```
 
-sesuai dengan nama folder tempat file OpenDK di-ekstraksi
+sesuai dengan nama folder tempat file OpenDK di-ekstraksi.
+
+Simpan perubahan yang telah dibuat.
 
 ### Siapkan database untuk OpenDK
 
@@ -60,20 +61,31 @@ Di cPanel gunakan Mysql Database Wizard untuk membuat database dan user. Kemudia
 
 ### Install
 
-1. Buat file `.env`.
+1. Copy file `.env.example` ke file `.env`.
 2. Hapus file `storage/installed` kalau ada.
-3. Di browser anda, buka url aplikasi anda, `demo.opendk.my.id`.
-4. Installer akan otomatis terbuka. Klik _Cek Kebutuhan`.
+3. Di browser anda, buka url aplikasi anda, misalnya `demo.opendk.my.id`.
+4. Installer akan otomatis terbuka. Klik _Cek Kebutuhan_.
+
 ![dk-installer-1](https://user-images.githubusercontent.com/249563/57964574-744b0780-798b-11e9-964f-8667472c8636.jpg)
+
 5. Periksa semua _Kebutuhan Server_ terpenuhi (hijau). Klik _Cek Hak Akses_.
+
 ![dk-installer-2](https://user-images.githubusercontent.com/249563/57964575-744b0780-798b-11e9-8594-9a57de6ba132.jpg)
+
 6. Periksa semua _Hak Akses_ terpenuhi (hijau). Klik _Konfigurasi Lingkungan_.
+
 ![dk-installer-3](https://user-images.githubusercontent.com/249563/57964576-744b0780-798b-11e9-8b1a-97f94c75cd49.jpg)
+
 7. Pilih _Classic Text Editor_.
+
 ![dk-installer-4 1](https://user-images.githubusercontent.com/249563/57964661-deb07780-798c-11e9-962c-43a8cc3fcaff.jpg)
+
 8. Di _Classic Environment Editor_, ubah teks untuk file `.env` seperti ditunjukkan di gambar berikut. Setelah menyimpan file `.env`, klik _Simpan dan Pasang` untuk menjalankan install.
+
 ![dk-installer-4](https://user-images.githubusercontent.com/249563/57964577-74e39e00-798b-11e9-93e2-9e589ed3c0d0.jpg)
+
 9. Tampilan berikut menunjukkan install telah berhasil. Klik _Klik disini untuk keluar_ untuk membuka OpenDK.
+
 ![dk-installer-5](https://user-images.githubusercontent.com/249563/57964578-74e39e00-798b-11e9-842c-30ff4b7a1170.jpg)
 ![dk-installer-6](https://user-images.githubusercontent.com/249563/57964579-757c3480-798b-11e9-8a43-e408cc2734c7.jpg)
 
