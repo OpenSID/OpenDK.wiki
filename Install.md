@@ -2,11 +2,11 @@
 
 ### Unduh OpenDK
 
-Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. File OpenDK-master.zip akan terunduh.
+Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. File `OpenDK-master.zip` akan terunduh.
 
 ### Siapkan Data Kecamatan anda
 
-Ekstrak OpenDK-master.zip
+Ekstrak `OpenDK-master.zip`
 
 Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti data yang ada dengan data kecamatan anda:
 
@@ -18,14 +18,13 @@ Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti da
 
 1. Buka cPanel di hosting anda.
 
-[Screenshot cPanel]
+![cpanel](https://user-images.githubusercontent.com/249563/57964911-b32f8c00-7990-11e9-9dc1-c1c2eb984a84.jpg)
 
 2. Klik _File Manager_
-
 3. Klik _Upload_. Unggah `OpenDK-master.zip` ke root directory – bukan ke `public_html`.
-4. Extract `OpenDK-master.zip` ke folder `opendk`. Hasil di cPanel file manager akan seperti berikut:
+4. Extract `OpenDK-master.zip` ke folder `opendk`. Hasil di cPanel _File Manager_ akan seperti berikut:
 
-[screenshot cPanel File manager]
+![file-manager](https://user-images.githubusercontent.com/249563/57964912-b32f8c00-7990-11e9-8206-928d9f66866c.jpg)
 
 5. Buka folder `opendk` dan pindahkan (MOVE) semua file di dalam folder `public` ke folder `public_html`. Hapus folder `public` yang sekarang seharusnya sudah kosong.
 
