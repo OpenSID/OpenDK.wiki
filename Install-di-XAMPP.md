@@ -17,7 +17,11 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 5. Composer akan menginstall dependency paket dari source code tersebut hingga selesai.
 6. Jalankan perintah php artisan, untuk menguji apakah perintah artisan Laravel bekerja.
 7. Buat database baru (kosong) pada mysql (melalui phpmyadmin).
-8. Gandakan file .env.example, lalu rename menjadi .env.
+8. Gandakan file `.env.example`, lalu rename menjadi `.env`.
 9. Dari command prompt/terminal, jalankan php artisan key:generate (untuk generate key).
 10. Setting koneksi database di file .env (DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD).
+11. Edit File `DasDataUmumTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
+12. Edit File `DasProfilTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
 11. Jalan kan perintah php artisan migrate db:seed (berfungsi untuk memasukkan data ke dalam database).
+
+Apabila semua langkah di atas dijalankan tanpa ada kendala, Aplikasi OpenDK (Dashboard Kecamatan) sudah siap untuk dijalankan dengan mengetikkan alamat `http://localhost/opendk` di Chrome atau Firefox.
