@@ -1,3 +1,4 @@
 Welcome to the OpenDK wiki!
 
-[[Install]]
+[[Install di cPanel]]
+[[Install di XAMPP]]
