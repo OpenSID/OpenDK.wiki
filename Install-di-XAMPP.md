@@ -5,7 +5,8 @@ Pada panduan di bawah ini, kita asumsikan sudah terbiasa dengan PHP menggunakan 
 ## Persiapan :
 1. Memiliki CLI/Command Line Interface berupa Command Prompt (CMD) atau Power Shell (Terminal).
 2. Memiliki Web Server (misal XAMPP) dengan PHP minimal versi 5.6. (disarankan versi 7.xx)
-3. Apabila **Composer** belum terinstall, donwload terlebih dulu di https://getcomposer.org/download/, yang dilanjutkan dengan menjalankan aplikasi composer hasil download tadi sampai **Composer** terpasang. Untuk pengecekan bisa jalankan `composer -v` melalui command prompt/terminal.
+3. Apabila **Composer** belum terinstall, donwload terlebih dulu di https://getcomposer.org/download/, yang dilanjutkan dengan menjalankan aplikasi composer hasil download tadi sampai **Composer** terpasang. 
+Untuk pengecekan bisa jalankan `composer -v` melalui command prompt/terminal.
 4. _Memiliki koneksi internet_ (untuk proses installasi).
 
 ## Langkah berikutnya :
