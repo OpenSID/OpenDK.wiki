@@ -12,7 +12,6 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 ## Langkah berikutnya :
 1. Download Source Code dari repository Github (https://github.com/opensid/opendk/) dalam bentuk file Zip.
 2. Extract file zip (source code) ke dalam direktori htdocs pada XAMPP, misal htdocs/opendk.
-![](https://ibb.co/HYhgvgQ)
 3. Melalui terminal(command prompt), pindah direktori/folder direktori opendk (cd c:\xampp\htdocs\opendk).
 4. Jalankan perintah composer install (Ini yang perlu koneksi internet).
 5. Composer akan menginstall dependency paket dari source code tersebut hingga selesai.
