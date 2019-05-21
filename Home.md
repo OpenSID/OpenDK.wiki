@@ -1,4 +1,7 @@
-Welcome to the OpenDK wiki!
+## Selamat datang di Panduan OpenDK!
+### OpenDK
+**OpenDK** adalah _**Sistem Informasi Kecamatan (Dashboard Kecamatan)**_ yang sengaja dirancang supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli **OpenDK**. **OpenDK** awalnya dikembangkan menggunakan Dashboard Kecamatan dari KOMPAK (_kompak.or.id_). Dashboard Kecamatan terakhir yang dipakai adalah `versi 1.0.0`
+<br />
 
 * [[Install di cPanel]]
 * [[Install di XAMPP]]
