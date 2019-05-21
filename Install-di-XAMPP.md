@@ -37,8 +37,8 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <img src=https://user-images.githubusercontent.com/45786885/58005554-1ac01580-7b10-11e9-93af-a73fc8c1f6fc.png width=80%>
 <br /><br />
 
-11. Jalan kan perintah `php artisan migrate db:seed` dari _command prompt/terminal_. (berfungsi untuk memasukkan data ke dalam database).
-<img src=https://user-images.githubusercontent.com/45786885/58005610-3a573e00-7b10-11e9-9af5-9b9c179de585.png width=80%>
+11. Jalan kan perintah `php artisan migrate db:refresh --seed` dari _command prompt/terminal_. (berfungsi untuk memasukkan data ke dalam database).
+<img src=https://user-images.githubusercontent.com/45786885/58081806-e2880800-7bdf-11e9-8f8b-fad900bcffb5.png width=80%>
 <br /><br />
 
 Apabila semua langkah di atas dijalankan tanpa ada kendala, Aplikasi OpenDK (Dashboard Kecamatan) sudah siap untuk digunakan dengan mengetikkan alamat `http://localhost/opendk` di Chrome atau Firefox.
