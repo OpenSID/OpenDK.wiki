@@ -57,8 +57,8 @@ deployment:
 #### Commit file `.cpanel.yml` ke repository OpenDK
 1. Di cPanel, buka _Advanced > Terminal_
 1. Ketikkan `cd repositories/OpenSID` + Enter
-1. Ketikkan `git config --global user.email “herry.wanda@opendesa.i"` + Enter
-1. Ketikkan `git config -- global user.name “herry wanda”` + Enter
+1. Ketikkan `git config --global user.email “<email anda>"` + Enter
+1. Ketikkan `git config -- global user.name “<nama anda>”` + Enter
 1. Ketikkan `git status` + Enter, dan yakinkan hasilnya melaporkan adanya penambahan file `.cpanel.yml`
 1. Ketikkan `git add .` + Enter
 1. Ketikkan `git commit -m “Tambah .cpanel.yml”` + Enter
