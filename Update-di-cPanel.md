@@ -56,7 +56,7 @@ deployment:
 
 #### Commit file `.cpanel.yml` ke repository OpenDK
 1. Di cPanel, buka _Advanced > Terminal_
-1. Ketikkan `cd repositories/OpenSID` + Enter
+1. Ketikkan `cd repositories/OpenDK` + Enter
 1. Ketikkan `git config --global user.email “<email anda>"` + Enter
 1. Ketikkan `git config -- global user.name “<nama anda>”` + Enter
 1. Ketikkan `git status` + Enter, dan yakinkan hasilnya melaporkan adanya penambahan file `.cpanel.yml`
@@ -68,7 +68,7 @@ deployment:
 Setelah semua persiapan di atas telah dilakukan, script OpenDK dapat diupdate mengikuti langkah-langkah berikut.
 
 #### Deploy script OpenDK
-Proses berikut akan menimpa script OpenDK di folder `opendk` dan `public_html` dengan script versi baru.
+Proses berikut akan menimpa script OpenDK di folder `opendk` dan `public_html` dengan script versi baru, kecuali file ubahan kecamatan yang tidak boleh ditimpa.
 
 1. Di cPanel, buka _Files > Git Version Control_
 1. Klik Kelola (atau Manage) untuk repository OpenDK
