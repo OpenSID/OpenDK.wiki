@@ -4,7 +4,7 @@ Berikut ini langkah-langkah untuk mengupdate script OpenDK (versi terbaru dari G
 
 Prosedur update ini berasumsi:
 
-1. Struktur folder di hosting cPanel seperti hasil install mengikuti prosedur di [[Install-di-cPanel]]. Yaitu, script utama tersimpan di folder `opendk` dan isi folder _public_ telah dipindahkan ke folder `public_html`.
+1. Struktur folder di hosting cPanel adalah hasil install mengikuti prosedur di [[Install-di-cPanel]]. Yaitu, script utama tersimpan di folder `opendk` dan isi folder _public_ telah dipindahkan ke folder `public_html`.
 2. cPanel menyediakan menu sbb. Gunakan hosting (seperti yg disediakan OpenDesa) yang menyediakan menu-menu itu.
     * _Files > Git Version Control_, dan
     * _Advanced > Terminal_
