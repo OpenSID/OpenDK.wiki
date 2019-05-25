@@ -39,7 +39,7 @@ Langkah berikut ini hanya perlu dilakukan satu kali. Kalau repository OpenDK sud
 
 #### Buat file `.cpanel.yml` untuk repository OpenDK
 1. Buka cPanel _Files > File Manager_. Perhatikan dan catat nama instalasi yang ada di menu navigasi di bagian atas sesudah `/home/` 
-1. Masuk ke folder repositories/OpenDK
+1. Masuk ke folder `repositories/OpenDK`
 1. Buat file baru .`cpanel.yml`. Perhatikan ada titik di awal nama file. File seperti ini defaultnya tidak tampil, yaitu 'hidden'. Untuk menampilkan file yang ‘hidden’ klik setting -> centang 'show hidden'.
 1. Salin ke file itu script di bawah ini  :
 ```
@@ -65,12 +65,21 @@ deployment:
 1. Ketikkan `git status` + Enter, dan yakinkan hasilnya melaporkan tidak ada perubahan
 
 ### Update script OpenDK 
+Setelah semua persiapan di atas telah dilakukan, script OpenDK dapat diupdate mengikuti langkah-langkah berikut.
 
 #### Deploy script OpenDK
+Proses berikut akan menimpa script OpenDK di folder `opendk` dan `public_html` dengan script versi baru.
+
 1. Di cPanel, buka _Files > Git Version Control_
 1. Klik Kelola (atau Manage) untuk repository OpenDK
 1. Klik tab Pull or Deploy
 1. Klik Deploy HEAD Commit
 1. Buka _Files > File Manager_, dan yakinkan script OpenDK telah disalin ke folder `opendk` dan `public_html`
 
+#### Jalankan migrasi
+Jalankan proses berikut untuk mengubah struktur database sesuai dengan kebutuhan versi OpenDK yang baru.
+
+1. Di browser, buka `<URL aplikasi>/update` (misalnya: `https://luak.opendesa.id/update`)
+
+Kalau tidak ada perubahan database untuk versi OpenDK yang baru ini, layar kosong akan tampil dengan pesan 'Sorry, the page you are looking for could not be found.'
 
