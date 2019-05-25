@@ -25,6 +25,52 @@ File di folder `public_html` yang tidak boleh ditimpa:
 * `index.php`
 * `storage`
 
-### Siapkan repository supaya bisa update menggunakan _git_
+### Siapkan repository OpenDK supaya bisa update menggunakan _git_
+
+Langkah berikut ini hanya perlu dilakukan satu kali. Kalau repository OpenDK sudah ada, langkah berikut tidak perlu dilakukan lagi.
+
+#### Pasang repository OpenDK menggunakan Git
+1. Login ke cPanel
+1. Buka _Files > Git Version Control_
+1. Create repository baru
+1. Di isian Clone URL, masukkan url https://github.com/OpenDK/OpenDK.git
+1. Di isian Repository Path dan Repository Name gunakan nama default OpenDK
+1. Tekan tombol _Create_
+
+#### Buat file `.cpanel.yml` untuk repository OpenDK
+1. Buka cPanel _Files > File Manager_. Perhatikan dan catat nama instalasi yang ada di menu navigasi di bagian atas sesudah `/home/` 
+1. Masuk ke folder repositories/OpenDK
+1. Buat file baru .`cpanel.yml`. Perhatikan ada titik di awal nama file. File seperti ini defaultnya tidak tampil, yaitu 'hidden'. Untuk menampilkan file yang ‘hidden’ klik setting -> centang 'show hidden'.
+1. Salin ke file itu script di bawah ini  :
+```
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/<instalasi>/opendk
+    - export PUBLICPATH=/home/<instalasi>/public_html
+    - /bin/cp -rf * $DEPLOYPATH
+    - /bin/cp -rf public/bower_components public/css public/img public/installer public/js  $PUBLICPATH
+```
+1. Ubah baris lokasi sasaran DEPLOYPATH dan PUBLICPATH sesuai dengan path instalasi
+1. Simpan file `.cpanel.yml`
+
+#### Commit file `.cpanel.yml` ke repository OpenDK
+1. Di cPanel, buka _Advanced > Terminal_
+1. Ketikkan `cd repositories/OpenSID` + Enter
+1. Ketikkan `git config --global user.email “herry.wanda@opendesa.i"` + Enter
+1. Ketikkan `git config -- global user.name “herry wanda”` + Enter
+1. Ketikkan `git status` + Enter, dan yakinkan hasilnya melaporkan adanya penambahan file `.cpanel.yml`
+1. Ketikkan `git add .` + Enter
+1. Ketikkan `git commit -m “Tambah .cpanel.yml”` + Enter
+1. Ketikkan `git status` + Enter, dan yakinkan hasilnya melaporkan tidak ada perubahan
+
+### Update script OpenDK 
+
+#### Deploy script OpenDK
+1. Di cPanel, buka _Files > Git Version Control_
+1. Klik Kelola (atau Manage) untuk repository OpenDK
+1. Klik tab Pull or Deploy
+1. Klik Deploy HEAD Commit
+1. Buka _Files > File Manager_, dan yakinkan script OpenDK telah disalin ke folder `opendk` dan `public_html`
 
 
