@@ -67,6 +67,22 @@ deployment:
 ### Update script OpenDK 
 Setelah semua persiapan di atas telah dilakukan, script OpenDK dapat diupdate mengikuti langkah-langkah berikut.
 
+#### Backup database 
+1. Di cPanel, buka _Database > Phpmyadmin_ 
+1. Pilih database yang digunakan
+1. Export ke komputer lokal, simpan di tempat yang aman
+
+#### Update repository OpenDK (masukkan script terbaru langsung dari Github)
+
+1. Pergi ke dashboard cPanel
+1. Buka _File > Git Version Control_
+1. Klik Kelola (atau Manage) untuk repository OpenDK
+1. Klik tab _Pull or Deploy_
+1. Klik _Update from Remote_
+1. Apabila terjadi error “fatal: Not possible to fast-forward, aborting.", hapus git repository dan buat ulang:
+    1. Di _File Manager_, hapus folder `repositories/OpenDK`
+    1. Buat repository OpenDK dari awal lagi (lihat prosedur di atas).
+
 #### Deploy script OpenDK
 Proses berikut akan menimpa script OpenDK di folder `opendk` dan `public_html` dengan script versi baru, kecuali file ubahan kecamatan yang tidak boleh ditimpa.
 
