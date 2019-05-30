@@ -23,7 +23,10 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <br /><br />
 
 7. Buat database baru (kosong) pada mysql (melalui phpmyadmin).
-8. Gandakan file `.env.example`, lalu rename menjadi `.env`.
+8. Gandakan file `.env.example`, lalu rename menjadi `.env`
+<img src=https://user-images.githubusercontent.com/45786885/58600673-c820ef00-82af-11e9-930a-3df53ad2d339.png width=80%>
+<br /><br />
+
 9. Dari _command prompt/terminal_, jalankan `php artisan key:generate` (untuk generate key).
 10. Setting koneksi database di file `.env` (DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD).
 <img src=https://user-images.githubusercontent.com/45786885/58005277-78a02d80-7b0f-11e9-932b-4ac441fed733.png width=80%>
