@@ -31,7 +31,7 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <img src=https://user-images.githubusercontent.com/45786885/58600799-34035780-82b0-11e9-9801-8d8ac3c1479a.png width=80%>
 <br /><br />
 
-10. Setting koneksi database di file `.env` (DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD).
+10. Setting koneksi database di file `.env` (DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD). Bisa menggunakan Notepad atau Notepad++ untuk editor nya.
 <img src=https://user-images.githubusercontent.com/45786885/58005277-78a02d80-7b0f-11e9-932b-4ac441fed733.png width=80%>
 <br /><br />
 
