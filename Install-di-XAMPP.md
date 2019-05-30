@@ -32,7 +32,7 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <br /><br />
 
 10. Setting koneksi database di file `.env` (DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD). Bisa menggunakan Notepad atau Notepad++ untuk editor nya.
-<img src=https://user-images.githubusercontent.com/45786885/58005277-78a02d80-7b0f-11e9-932b-4ac441fed733.png width=80%>
+<img src=https://user-images.githubusercontent.com/45786885/58601946-243a4200-82b5-11e9-9afa-345fc1558234.png width=80%>
 <br /><br />
 
 11. Edit File `DasDataUmumTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
@@ -43,8 +43,12 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <img src=https://user-images.githubusercontent.com/45786885/58005554-1ac01580-7b10-11e9-93af-a73fc8c1f6fc.png width=80%>
 <br /><br />
 
-11. Jalan kan perintah `php artisan migrate db:refresh --seed` dari _command prompt/terminal_. (berfungsi untuk memasukkan data ke dalam database).
-<img src=https://user-images.githubusercontent.com/45786885/58081806-e2880800-7bdf-11e9-8f8b-fad900bcffb5.png width=80%>
+11. Jalan kan perintah `php artisan migrate` dari _command prompt/terminal_. (berfungsi untuk membuat tabel ke dalam database).
+<img src=https://user-images.githubusercontent.com/45786885/58601266-526a5280-82b2-11e9-9f52-b559474a99b9.png width=80%>
+<br /><br />
+
+12. Dilanjutkan dengan perintah 'php artisan db:seed' (berfungsi untuk memasukkan data awal ke dalam tabel-tabel yang telah tercipta sebelumnya melalui langkah nomor 11)
+<img src=https://user-images.githubusercontent.com/45786885/58601314-6dd55d80-82b2-11e9-97a5-f523241a8cd9.png width=80%>
 <br /><br />
 
 Apabila semua langkah di atas dijalankan tanpa ada kendala, Aplikasi OpenDK (Dashboard Kecamatan) sudah siap untuk digunakan dengan mengetikkan alamat `http://localhost/opendk` di Chrome atau Firefox.
