@@ -60,4 +60,18 @@ dilanjutkan dengan mengikuti wizard (langkah-langkah) :
 <br /><br />
 <img src=https://user-images.githubusercontent.com/45786885/58609564-23fc6f80-82d2-11e9-82d8-16b414587aa6.png width=80%>
 <br /><br />
+<img src=https://user-images.githubusercontent.com/45786885/58609670-a71dc580-82d2-11e9-80eb-a65beafb5e24.png width=80%>
+<br /><br />
+<img src=https://user-images.githubusercontent.com/45786885/58609754-f3690580-82d2-11e9-9235-bb9f888aac89.png width=80%>
+<br /><br />
+<img src=https://user-images.githubusercontent.com/249563/57964577-74e39e00-798b-11e9-93e2-9e589ed3c0d0.jpg width=80%>
+<br /><br />
 
+Jika ada pesan kesalahan : `whoops looks like something went wrong` di browser, abaikan saja.
+Selanjutnya, buka aplikasi OpenDK dengan alamat : `http://localhost/opendk` dari browser Firefox/Chrome
+<img src=https://user-images.githubusercontent.com/45786885/58609956-da148900-82d3-11e9-98c5-cb58cce62442.png width=80%>
+<br /><br />
+
+Untuk masuk sebagai Administrator, bisa login menggunakan : 
+- Username : admin@mail.com
+- Password : password
