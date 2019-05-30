@@ -52,5 +52,12 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <br /><br />
 
 Apabila semua langkah di atas dijalankan tanpa ada kendala, Aplikasi OpenDK (Dashboard Kecamatan) sudah siap untuk digunakan dengan mengetikkan alamat `http://localhost/opendk` di Chrome atau Firefox.
-Langkah berikutnya adalah, jika keluar seperti gambar di bawah ini : 
+Langkah berikutnya adalah, jika keluar seperti gambar di bawah ini :
+<img src=https://user-images.githubusercontent.com/249563/57964574-744b0780-798b-11e9-964f-8667472c8636.jpg width=80%>
+<br /><br />
+dilanjutkan dengan mengikuti wizard (langkah-langkah) : 
+<img src=https://user-images.githubusercontent.com/45786885/58609388-97ea4800-82d1-11e9-9d1f-a608852f559a.png width=80%>
+<br /><br />
+<img src=https://user-images.githubusercontent.com/45786885/58609564-23fc6f80-82d2-11e9-82d8-16b414587aa6.png width=80%>
+<br /><br />
 
