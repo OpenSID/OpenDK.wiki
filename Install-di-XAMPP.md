@@ -68,7 +68,7 @@ dilanjutkan dengan mengikuti wizard (langkah-langkah) :
 <br /><br />
 
 Jika ada pesan kesalahan : `whoops looks like something went wrong` di browser, abaikan saja.
-Selanjutnya, buka aplikasi OpenDK dengan alamat : `http://localhost/opendk` dari browser Firefox/Chrome
+Selanjutnya, buka aplikasi OpenDK dengan alamat : `http://localhost/opendk` dari browser.
 <img src=https://user-images.githubusercontent.com/45786885/58609956-da148900-82d3-11e9-98c5-cb58cce62442.png width=80%>
 <br /><br />
 
