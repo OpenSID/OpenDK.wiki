@@ -7,3 +7,8 @@
 * [[Install di XAMPP]]
 
 * [[Update di cPanel]]
+
+
+### Contoh data untuk impor
+
+https://github.com/OpenSID/OpenDK/files/3404175/OneDrive-2019-02-14.zip
