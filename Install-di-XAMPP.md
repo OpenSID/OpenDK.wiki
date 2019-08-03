@@ -11,6 +11,7 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 <br /><br />
 4. Memiliki koneksi internet (untuk proses installasi). <br />
 5. Jalankan XAMPP/WAMPP/LARAGON dengan hak sebagai Administrator atau lebih dikenal dengan `Run As Administrator`
+<br />
 
 ## Langkah berikutnya :
 1. Download Source Code dari repository Github (https://github.com/opensid/opendk/) dalam bentuk file Zip.
