@@ -4,12 +4,13 @@ Pada panduan di bawah ini, kita asumsikan sudah terbiasa dengan PHP menggunakan 
 
 ## Persiapan :
 1. Memiliki _CLI/Command Line Interface_ berupa _Command Prompt (CMD)_ atau _Power Shell (Terminal)_.
-2. Memiliki Web Server (misal XAMPP) dengan PHP minimal versi 5.6. (disarankan versi 7.xx)
+2. Memiliki Web Server (XAMPP/WAMPP/LARAGON) dengan PHP minimal versi 7.00 dan maksimal versi 7.2
 3. Apabila **Composer** belum terinstall, donwload terlebih dulu di https://getcomposer.org/download/, yang dilanjutkan dengan menjalankan aplikasi composer hasil download tadi sampai **Composer** terpasang. 
 Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecekan apakah **Composer** sudah terpasang.
 <img src=https://user-images.githubusercontent.com/45786885/58004975-bfd9ee80-7b0e-11e9-8ad5-6328e75f30d3.png width=70%>
 <br /><br />
 4. Memiliki koneksi internet (untuk proses installasi).
+5. Jalankan XAMPP/WAMPP/LARAGON dengan hak sebagai Administrator atau lebih dikenal dengan `Run As Administrator`
 
 ## Langkah berikutnya :
 1. Download Source Code dari repository Github (https://github.com/opensid/opendk/) dalam bentuk file Zip.
