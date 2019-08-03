@@ -9,7 +9,7 @@ Pada panduan di bawah ini, kita asumsikan sudah terbiasa dengan PHP menggunakan 
 Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecekan apakah **Composer** sudah terpasang.
 <img src=https://user-images.githubusercontent.com/45786885/58004975-bfd9ee80-7b0e-11e9-8ad5-6328e75f30d3.png width=70%>
 <br /><br />
-4. Memiliki koneksi internet (untuk proses installasi).
+4. Memiliki koneksi internet (untuk proses installasi). <br />
 5. Jalankan XAMPP/WAMPP/LARAGON dengan hak sebagai Administrator atau lebih dikenal dengan `Run As Administrator`
 
 ## Langkah berikutnya :
