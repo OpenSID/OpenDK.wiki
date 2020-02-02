@@ -16,8 +16,8 @@ Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti da
 ```
                 'id' => 1,
                 'provinsi_id' => '11',
-                'kabupaten_id' => '1107',
-                'kecamatan_id' => '1107062',
+                'kabupaten_id' => '11.07',
+                'kecamatan_id' => '11.07.62',
 ```
 
 ![data-profil](https://user-images.githubusercontent.com/249563/57965165-94cb8f80-7994-11e9-881b-2677306f506d.jpg)
@@ -27,7 +27,7 @@ Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti da
 ```
                 'id' => 1,
                 'profil_id' => 1,
-                'kecamatan_id' => '1107062',
+                'kecamatan_id' => '11.07.62',
 ```
 
 ![data-umum](https://user-images.githubusercontent.com/249563/57965166-95642600-7994-11e9-9601-4e501b0aaf07.jpg)
@@ -35,8 +35,8 @@ Cari folder `database/seeds`. Di dalam folder itu ubah file berikut dan ganti da
 3. `database/seeds/DasDataDesaTableSeeder.php` - Ubah file ini untuk mengisi daftar desa di kecamatan anda. Tidak semua data perlu diisi. Yang harus diisi adalah data berikut untuk setiap desa. Data lainnya dapat diubah di form isian OpenDK.
 ```
                 'id' => 1,
-                'desa_id' => ' 110706200',
-                'kecamatan_id' => '1107062',
+                'desa_id' => ' 11.07.62.2001',
+                'kecamatan_id' => '11.07.62',
 ```
 
 ![data-desa](https://user-images.githubusercontent.com/249563/57965164-94cb8f80-7994-11e9-9f23-c9843966e27a.jpg)
