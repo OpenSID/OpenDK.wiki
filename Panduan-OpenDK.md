@@ -4,7 +4,7 @@
 <br />
 
 * [[Install di cPanel]]
-* [[Install di XAMPP]]
+* [[Install di Lokal XAMPP atau ]]
 
 * [[Update di cPanel]]
 
