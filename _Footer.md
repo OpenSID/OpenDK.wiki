@@ -1,1 +1,1 @@
-OpenDK [Dashboard Kecamatan]
+OpenDK [Dashboard Kecamatan Terbuka]
