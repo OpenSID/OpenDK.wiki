@@ -1,6 +1,6 @@
 ## Berikut ini langkah-langkah Instalasi Aplikasi OpenDK di PC/Laptop (Lokal)
 
-Pada panduan di bawah ini, kita asumsikan sudah terbiasa dengan PHP menggunakan XAMPP di Windows, akan tetapi belum berkenalan dengan Composer dan Laravel.
+Pada panduan di bawah ini, kita asumsikan sudah terbiasa dengan PHP menggunakan XAMPP/Laragon di Windows, akan tetapi belum berkenalan dengan Composer dan Laravel.
 
 ## Persiapan :
 1. Memiliki _CLI/Command Line Interface_ berupa _Command Prompt (CMD)_ atau _Power Shell (Terminal)_.
@@ -36,19 +36,20 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 10. Setting koneksi database di file `.env` (DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD). Bisa menggunakan Notepad atau Notepad++ untuk editor nya.
 <img src=https://user-images.githubusercontent.com/45786885/58601946-243a4200-82b5-11e9-9afa-345fc1558234.png width=80%>
 <br />
-**Perhatian **: Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
+-- PERHATIAN: Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
 <br /><br />
 
 11. Edit File `DasDataUmumTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
 <img src=https://user-images.githubusercontent.com/45786885/58005504-f6fccf80-7b0f-11e9-92db-6e4f8d225fee.png width=80%>
 <br />
-**Perhatian **: Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan dan atau desa berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
+-- PERHATIAN : Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan dan atau desa berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
 <br /><br />
 
 12. Edit File `DasProfilTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
 <img src=https://user-images.githubusercontent.com/45786885/58005554-1ac01580-7b10-11e9-93af-a73fc8c1f6fc.png width=80%>
 <br />
-**Perhatian **: Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan dan atau desa berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
+
+-- PERHATIAN : Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan dan atau desa berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
 <br /><br />
 
 11. Jalan kan perintah `php artisan migrate` dari _command prompt/terminal_. (berfungsi untuk membuat tabel ke dalam database).
