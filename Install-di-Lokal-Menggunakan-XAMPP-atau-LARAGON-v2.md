@@ -1,4 +1,4 @@
-Langkah-langkahnya sama dengan Instalasi di cPanel kecuali : 
+Langkah-langkahnya sama dengan Instalasi di cPanel, **kecuali** : 
 1. Tanpa di compress lagi (zip)
 2. Tanpa Upload
 
