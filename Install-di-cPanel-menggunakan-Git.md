@@ -9,7 +9,9 @@ Jika kesulitan mencari hosting yang memenuhi syarat, dapat menggunakan Layanan H
 
 ## Langkah install OpenDK
 
-Langkah berikut adalah untuk menginstall OpenDK di folder root, bukan di subdomain atau subfolder.
+Langkah berikut adalah untuk menginstall OpenDK di folder `root`, bukan di subdomain atau subfolder.
+
+### Pasang script OpenDK ke folder `opendk`
 
 1. Login ke cPanel
 2. Masuk ke menu Terminal
@@ -22,4 +24,36 @@ Langkah berikut adalah untuk menginstall OpenDK di folder root, bukan di subdoma
 cd opendk
 composer install
 ```
+
+### Siapkan data kecamatan anda
+
+Ikuti petunjuk di https://github.com/OpenSID/OpenDK/wiki/Install-di-cPanel untuk menyiapkan data kecamatan , menggunakan fitur File Manager di cPanel.
+
+### Siapkan database untuk OpenDK
+
+Gunakan fitur MySQL di cPanel untuk membuat database untuk OpenDK.
+
+### Siapkan file setting aplikasi
+
+Salin file `.env.example` ke `.env`.
+Edit bagian file itu seperti diperlihatkan di gambar berikut.
+
+### Isi database siap untuk dijalankan
+
+```
+php artisan migrate
+php artisan db:seed
+```
+
+### Ganti folder `public_html`
+
+Lakukan dari folder `root`
+```
+cd ..
+rm –rf public_html
+ln –s opendk/public public_html
+```
+
+
+
 
