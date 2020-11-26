@@ -47,6 +47,8 @@ php artisan db:seed
 
 ### Ganti folder `public_html`
 
+Hapus folder `public_html` dan ganti dengan symlink ke folder `opendk/public`.
+
 Lakukan dari folder `root`
 ```
 cd ..
