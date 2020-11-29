@@ -39,19 +39,6 @@ Jalankan `composer -v` melalui command prompt/terminal, untuk melakukan pengecek
 -- PERHATIAN: Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
 <br /><br />
 
-11. Edit File `DasDataUmumTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
-<img src=https://user-images.githubusercontent.com/45786885/58005504-f6fccf80-7b0f-11e9-92db-6e4f8d225fee.png width=80%>
-<br />
--- PERHATIAN : Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan dan atau desa berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
-<br /><br />
-
-12. Edit File `DasProfilTableSeeder.PHP` yang berada di folder `/opendk/database/seeds`
-<img src=https://user-images.githubusercontent.com/45786885/58005554-1ac01580-7b10-11e9-93af-a73fc8c1f6fc.png width=80%>
-<br />
-
--- PERHATIAN : Untuk versi terbaru dari OpenDK, sudah menggunakan kode kecamatan dan atau desa berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 14.04.56
-<br /><br />
-
 11. Jalan kan perintah `php artisan migrate` dari _command prompt/terminal_. (berfungsi untuk membuat tabel ke dalam database).
 <img src=https://user-images.githubusercontent.com/45786885/58601266-526a5280-82b2-11e9-9f52-b559474a99b9.png width=80%>
 <br /><br />
@@ -78,6 +65,7 @@ dilanjutkan dengan mengikuti wizard (langkah-langkah) :
 
 Jika ada pesan kesalahan : `whoops looks like something went wrong` di browser, abaikan saja.
 Selanjutnya, buka aplikasi OpenDK dengan alamat : `http://localhost/opendk` dari browser.
+<br /><br />
 <img src=https://user-images.githubusercontent.com/45786885/58609956-da148900-82d3-11e9-98c5-cb58cce62442.png width=80%>
 <br /><br />
 
