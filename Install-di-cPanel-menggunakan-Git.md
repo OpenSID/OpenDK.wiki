@@ -29,10 +29,6 @@ cd opendk
 composer install
 ```
 
-### Siapkan data kecamatan anda
-
-Ikuti petunjuk di https://github.com/OpenSID/OpenDK/wiki/Install-di-cPanel untuk menyiapkan data kecamatan , menggunakan fitur File Manager di cPanel.
-
 ### Siapkan file setting aplikasi
 
 Salin file `.env.example` ke `.env`.
