@@ -4,8 +4,6 @@
 <br />
 
 * [[Install di cPanel]]
-* [[Install di Lokal Menggunakan XAMPP atau LARAGON]]
-* [[Install di Lokal Menggunakan XAMPP atau LARAGON v2]]
 * [[Update di cPanel]]
 
 
