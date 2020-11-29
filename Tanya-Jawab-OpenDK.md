@@ -1,0 +1,12 @@
+## Tanya: Kenapa muncul error saat mengakses aplikasi OpenDK padahal proses instalasi berhasil???
+
+![error](https://user-images.githubusercontent.com/57283157/100545878-c6fbc400-3290-11eb-8037-5a0633d70386.JPG)
+
+**Jawab:** Kesalahan terjadi karena : 
+1. `KD_DEFAULT_PROFIL` pd file `.env` tdk di isi dengan benar. OpenDK menggunakan kode kecamatan berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 73.71.02
+
+![kode_wilayah](https://user-images.githubusercontent.com/57283157/100545982-543f1880-3291-11eb-8ec2-d643fe09af06.JPG)
+
+2. `KD_DEFAULT_PROFIL` tidak tersedia/kosong pd table ref_wilayah. Ini bisa terjadi apabila proses instalasi tdk menjalankan perintah `php artisan db:seed`(berfungsi untuk memasukkan data awal)
+![ref_wilayah](https://user-images.githubusercontent.com/57283157/100546747-936f6880-3295-11eb-8b22-827f27f1b330.JPG)
+<br />
