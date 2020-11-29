@@ -34,9 +34,10 @@ composer install
 Salin file `.env.example` ke `.env`.
 Edit bagian file itu seperti diperlihatkan di gambar berikut.
 
-https://user-images.githubusercontent.com/57283157/100545982-543f1880-3291-11eb-8ec2-d643fe09af06.JPG
+![](https://user-images.githubusercontent.com/57283157/100545982-543f1880-3291-11eb-8ec2-d643fe09af06.JPG)
 
 ### Isi database siap untuk dijalankan
+Jalankan perintah di bawah ini dengan menggunakan TERMINAL/COMMAND PROMPT
 
 ```
 php artisan migrate
