@@ -1,7 +1,5 @@
 ## Install di cPanel shared hosting
 
-OpenDK saat ini diinstall per kecamatan. Sebelum mulai, siapkan dulu data kecamatan anda, termasuk profil, data umum dan daftar desa di kecamatan anda.
-
 ### Unduh OpenDK
 
 Unduh rilis terbaru dari https://github.com/OpenSID/OpenDK dalam format .zip. File `OpenDK-master.zip` akan terunduh.
