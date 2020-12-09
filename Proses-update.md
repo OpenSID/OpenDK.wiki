@@ -4,7 +4,7 @@ Setup untuk menjalankan API:
 
 Jalankan composer update di terminal untuk menambahkan packages tymon/jwt-auth
 
-`composer update`
+`composer install`
 
 Jalankan command migrasi untuk menambahkan table
 
