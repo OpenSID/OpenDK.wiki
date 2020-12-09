@@ -10,11 +10,11 @@ Jalankan command migrasi untuk menambahkan table
 
 `php artisan migrate`
 
-Tambahkan config JWT_SECRET pada config env lalu jalankan command untuk generate jwt secret
+Tambahkan config JWT_SECRET pada config `.env` lalu jalankan command untuk generate jwt secret
 
 `php artisan jwt:secret`
 
-Ubah config QUEUE_DRIVER=file menjadi QUEUE_DRIVER=database pada config .env
+Ubah config `.env` QUEUE_DRIVER=file menjadi QUEUE_DRIVER=database pada config .env
 Jalankan command queue listen untuk background job
 
 `php artisan queue:listen`
