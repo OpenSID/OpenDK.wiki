@@ -37,11 +37,18 @@ Edit bagian file itu seperti diperlihatkan di gambar berikut.
 ![](https://user-images.githubusercontent.com/57283157/100545982-543f1880-3291-11eb-8ec2-d643fe09af06.JPG)
 
 ### Isi database siap untuk dijalankan
-Jalankan perintah di bawah ini dengan menggunakan TERMINAL/COMMAND PROMPT
+Masuk ke folder `opendk` dan jalankan perintah di bawah ini dengan menggunakan TERMINAL/COMMAND PROMPT
 
 ```
 php artisan migrate
 php artisan db:seed
+```
+### Siapkan link `public/storage`
+
+Buat symbolic link supaya `pubic/storage` mengarah ke `storage/app/public` Ini diperlukan untuk mengakses file, seperti image, di folder `storage/app/public`. Masuk ke folder `opendk` dan lakukan:
+
+```
+php artisan storage:link
 ```
 
 ### Ganti folder `public_html`
