@@ -2,7 +2,7 @@ Seperti kita ketahui password untuk user _super admin_ adalah text/string `passw
 
 Cara penggantian ini bisa dilakukan bersamaan dengan proses instalasi awal (bersama dengan file-file seed lain yang di edit) atau saat instalasi telah selesai. Khusus untuk cara kedua, yakni setelah instalasi selesai, kita perlu melakukan langkah tambahan setelah edit file dimaksud, yaitu dengan menjalankan perintah : 
 
-**`php artisan db:seed --class=UserstableSeeder`**
+**`php artisan db:seed --class=UsersTableSeeder`**
 
 ![](https://user-images.githubusercontent.com/45786885/79880153-d1600080-8419-11ea-9af9-6fe3e02366d9.png)
 
