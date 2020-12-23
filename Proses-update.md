@@ -2,15 +2,15 @@
 
 Setup untuk menjalankan API:
 
-Jalankan composer update di terminal untuk menambahkan packages tymon/jwt-auth
+Jalankan composer update di terminal untuk menambahkan packages baru yg ditambahkan pada update
 
 `composer install`
 
-Jalankan command migrasi untuk menambahkan table
+Jalankan command migrasi untuk menyesuaikan struktur database
 
 `php artisan migrate`
 
-Tambahkan config JWT_SECRET pada config `.env` lalu jalankan command untuk generate jwt secret
+Kalau belum dilakukan, tambahkan config JWT_SECRET pada config `.env` lalu jalankan command untuk generate jwt secret
 
 `php artisan jwt:secret`
 
