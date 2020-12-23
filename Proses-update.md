@@ -1,6 +1,6 @@
-## 2020-12-09:
+## 2020-12-23:
 
-Setup untuk menjalankan API:
+Proses yg umum dilakukan pada setiap update:
 
 Jalankan composer update di terminal untuk menambahkan packages baru yg ditambahkan pada update
 
