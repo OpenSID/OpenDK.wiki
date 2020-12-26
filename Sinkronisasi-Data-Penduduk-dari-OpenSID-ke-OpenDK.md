@@ -4,6 +4,7 @@ Proses sinkronisasi ini akan otomatis menambah atau mengubah atau menghapus data
 Sinkronisasi ini bisa dilakukan secara rutin/berkala sesuai waktu yg dijadwalkan misalnya 2x seminggu ataupun setiap hari.
 
 1. Persiapan (Dilakukan hanya di awal saja)
+
 A. Menu Pengaturan -> Aplikasi :
 
 Masukan alamat server OpenDK di kolom api_opendk_server
@@ -20,6 +21,7 @@ Klik tombol "Salin Key ke Clipboard"
 C. Menu Pengaturan -> Aplikasi :
 
 Tempatkan posisi kursor di kolom api_opendk_key, Klik mouse kanan, Pilih dan klik "Paste"
+
 2. Sinkronisasi database (Dilakukan rutin/berkala)
 Menu Pengaturan -> Database -> Export Database :
 
