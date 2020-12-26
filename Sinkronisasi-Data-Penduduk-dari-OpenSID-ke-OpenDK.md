@@ -2,6 +2,7 @@ Proses sinkronisasi ini akan otomatis menambah atau mengubah atau menghapus data
 Sinkronisasi ini bisa dilakukan secara rutin/berkala sesuai waktu yg dijadwalkan misalnya 2x seminggu ataupun setiap hari.
 
 1. Persiapan (Dilakukan hanya di awal saja)
+
 A. Menu Pengaturan -> Aplikasi :
 - Masukan alamat server OpenDK di kolom api_opendk_server
 - Masukan email login server OpenDK di kolom api_opendk_user
