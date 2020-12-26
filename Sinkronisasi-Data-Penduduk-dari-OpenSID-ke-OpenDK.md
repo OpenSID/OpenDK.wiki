@@ -30,4 +30,9 @@ Menu Pengaturan -> Database -> Export Database :
 ![sinkronisasi_datapenduduk3](https://user-images.githubusercontent.com/39736008/103152560-b66d3980-47bb-11eb-8c46-da49bdbf1ddb.png)
 
 3. Di OpenDK
-- Command queue listen untuk background job php artisan queue:listen sudah harus dijalankan.
+- Command queue listen untuk background sudah harus dijalankan.
+Buka Terminal bagi pengguna Linux atau Mac OS dan CMD bagi pengguna Windows -> Masuk Ke Directory/Folder tempat OpenDK diletakkan -> ketik:
+```terminal
+php artisan queue:listen
+```
+[![Screen-Shot-2020-12-27-at-06-29-28.png](https://i.postimg.cc/3xPSKzpn/Screen-Shot-2020-12-27-at-06-29-28.png)](https://postimg.cc/FYVgpWTL)
