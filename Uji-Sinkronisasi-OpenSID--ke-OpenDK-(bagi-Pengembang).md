@@ -1,4 +1,4 @@
-Prosedur ini untuk pengembang melakukan uji setting OpenSID dan OpenDK telah siap untuk sinkronisasi menggunakan API OpenDK. Lakukan menggunakan instalasi OpenSID dan OpenDK lokal.
+Prosedur ini untuk pengembang melakukan uji setting OpenSID Premium dan OpenDK telah siap untuk sinkronisasi menggunakan API OpenDK. Lakukan menggunakan instalasi OpenSID Premium dan OpenDK lokal.
 
 Ini dilakukan pada instalasi awal. Pastikan menggunakan commit terbaru branch `master` OpenDK dan branch `rilis` (atau `rilis-dev`) OpenSID Premium.
 
