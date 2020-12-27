@@ -5,7 +5,7 @@ Ini dilakukan pada instalasi awal. Pastikan menggunakan commit terbaru branch `m
 ## Di OpenDK
 
 1. Di file `.env` gunakan contoh `KD_DEFAULT_PROFIL=53.06.13` yg ada di `.env.example`
-2. Di terminal, siapkan database awal dengan jalankan:
+2. Di terminal, siapkan database awal dengan menjalankan:
 ```
 php artisan db:wipe
 php artisan migrate
