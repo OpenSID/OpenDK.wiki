@@ -20,9 +20,15 @@ Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenDK](https://www.facebook
 
 
 ### Panduan
+
+### Penggunaan
+
 Instalasinya diciptakan untuk mudah digunakan dan diaplikasikan dengan bantuan wizard (langkah demi langkah), proses pemasukan data cukup mudah dengan mengimpor dari file Excel.
 * [[Install di cPanel]]
 * [[Update di cPanel]]
+
+### Pengembangan
+* [[Cara Ikut Mengembangkan OpenDK]]
 
 ### Contoh data untuk impor
 https://github.com/OpenSID/OpenDK/files/3404175/OneDrive-2019-02-14.zip
