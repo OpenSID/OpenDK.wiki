@@ -6,8 +6,9 @@ Selain itu juga untuk mengembangkan OpenDK sebagai media menampilkan profil keca
 
 ## Data desa sebagai master data
 
+Untuk mencegah kerancuan data yg ada di desa dan dikecamatan, seperti data penduduk, data tersebut perlu dikelola di satu tempat. Yaitu penambahan dan pengubahan data seperti itu harus dilakukan di satu tempat. Tempat yg paling tepat untuk pengelolaan data seperti data penduduk adalah di desa dan bukan kecamatan, karena pemerintah desa yg paling mengetahui data di desa dan yg paling berkepentingan kelengkapan dan kemutakhiran data tersebut.
 
-
+Dengan demikian, pengelolaan data tersebut dilakukan di OpenSID, sedangkan OpenDK berperan sebagai tempat menampilkan dan melaporkan data tersebut.
 
 ## Sinkronisasi data di bawah kendali desa
 
