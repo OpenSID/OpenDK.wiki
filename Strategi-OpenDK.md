@@ -38,3 +38,5 @@ Sebaliknya, dengan pola di mana desa mengirim data ke OpenDK, pengiriman ini dap
 
 
 ## Ke depan menjelma menjadi sistem informasi kecamatan
+
+Setelah arus data antara desa dan kecamatan telah terbantu, dan ada kecamatan yg serius dan bersedia berkontribusi dalam pengembangan, OpenDK dapat dikembangkan lebih luas menjadi sistem informasi kecamatan. Yaitu, OpenDK bisa ditambahkan fitur khusus keperluan kecamatan, diluar keperluan desa langsung, seperti pengelolaan data kecamatan, misalnya artikel berita kecamatan, kepengurusan kecamatan, keuangan kecamatan, dsbnya.
