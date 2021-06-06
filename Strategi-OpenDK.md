@@ -22,14 +22,14 @@ Integrasi data OpenSID-OpenDK yang akan dikembangkan adalah sebagai berikut:
 
 Di mana OpenSID desa mempunyai akses jaringan Internet, proses ini dilakukan secara langsung menggunakan API. Proses ini dilakukan dengan cara OpenSID mengirim data ke OpenDK. Yaitu OpenDK menyediakan API yang akan digunakan OpenSID
 
-Cara ini dipilih sebagai metoda yang lebih realistis dan aman, dengan berbagai alasan:
+Cara ini dipilih sebagai metoda yang lebih realistis dan aman, karena kalau OpenDK yg mengambil dari OpenSID, akan ada berbagai kendala:
 
 * OpenSID desa belum tentu semuanya dapat diakses melalui internet pada waktu yang dijadwalkan OpenDK.
 * Desa belum tentu telah menyiapkan data yang akan dikirim pada waktu yang dijadwalkan OpenDK.
 * Setiap desa akan perlu meningkatkan keamanan database mereka terkait akses ke API pada OpenSID mereka.
 * Desa akan kehilangan kendali atas akses pada data mereka.
 
-Dengan pola di mana desa mengirim data ke OpenDK, pengiriman ini dapat dilakukan:
+Sebaliknya, dengan pola di mana desa mengirim data ke OpenDK, pengiriman ini dapat dilakukan:
 
 * Pada saat desa mempunyai akses internet yang baik
 * Pada saat perubahan data desa siap untuk dikirim ke OpenDK
