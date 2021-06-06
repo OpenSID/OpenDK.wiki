@@ -6,6 +6,7 @@ OpenDK [Dashboard Kecamatan Terbuka] adalah aplikasi yang bisa digunakan oleh Pe
 
 OpenDK sengaja dirancang terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli **OpenDK**. **OpenDK** awalnya dikembangkan menggunakan Dashboard Kecamatan dari KOMPAK (_kompak.or.id_). Dashboard Kecamatan terakhir yang dipakai adalah `versi 1.0.0`
 
+Arah pengembangan OpenDK dibahas di [[Strategi OpenDK]].
 
 ### Demo
 
