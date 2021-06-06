@@ -11,3 +11,6 @@ Selain itu juga untuk mengembangkan OpenDK sebagai media menampilkan profil keca
 
 ## Sinkronisasi data di bawah kendali desa
 
+
+
+## Ke depan menjelma menjadi sistem informasi kecamatan
