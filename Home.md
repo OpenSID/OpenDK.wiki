@@ -24,6 +24,13 @@ Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenDK](https://www.facebook
 
 ### Penggunaan
 
+#### 🔥 Spesifikasi Server
+| Dependensi | Versi |
+| --- | --- |
+| PHP | \>= 7.2.5 |
+| MySQL | \>= 5.7.8 |
+| Mariadb | \>= 10.2.7 |
+
 Instalasinya diciptakan untuk mudah digunakan dan diaplikasikan dengan bantuan wizard (langkah demi langkah), proses pemasukan data cukup mudah dengan mengimpor dari file Excel.
 * [[Install di cPanel]]
 * [[Update di cPanel]]
