@@ -22,7 +22,7 @@ Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenDK](https://www.facebook
 
 ### Panduan
 
-### Penggunaan
+### Pemasangan
 
 #### 🔥 Spesifikasi Server
 | Dependensi | Versi |
@@ -34,6 +34,10 @@ Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenDK](https://www.facebook
 Instalasinya diciptakan untuk mudah digunakan dan diaplikasikan dengan bantuan wizard (langkah demi langkah), proses pemasukan data cukup mudah dengan mengimpor dari file Excel.
 * [[Install di cPanel]]
 * [[Update di cPanel]]
+
+### Penggunaan
+
+`Untuk dilengkapi`
 
 ### Pengembangan
 * [[Cara Ikut Mengembangkan OpenDK]]
