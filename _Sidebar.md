@@ -42,4 +42,4 @@
 
 ### Lainnya
 * [[Tanya Jawab]]
-* [[Sinkronisasi Data OpenSID ke OpenDK]
+* [[Sinkronisasi Data OpenSID ke OpenDK]]
