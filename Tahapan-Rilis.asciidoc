@@ -2,7 +2,7 @@
 Rilis dilakukan 2 kali sebulang, yakni setiap tanggal 01 dan 15 jika terdapat penambahan dan perbaikan fitur. Jika tidak ada penambahan dan perbaikan fitur, maka rilis hanya dilakukan 1 kali saja (tgl 01) tiap bulannya.
 
 ## Penamaan Rilis
-Versi rilis OpenDK ditulis denga format v`thn.bln.tgl`, misalnya rilis 01 Agustus 2021 maka dapat ditulis `v21.08.01`
+Versi rilis OpenDK ditulis denga format 2 digit `v[thn].[bln].[tgl]`, misalnya rilis 01 Agustus 2021 maka dapat ditulis `v21.08.01`
 
 ## Proses Rilis
 Rilis dilakukan dengan melakukan merge branch `development` ke branch `master`.
