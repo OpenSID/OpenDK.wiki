@@ -2,7 +2,7 @@
 
 ### Install dan Update
 * [[Persiapan]]
-* [[Instal]]
+* [[Install]]
 * [[Update]]
 * [[Lainnya]]
 
