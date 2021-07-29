@@ -28,7 +28,7 @@
 * [[Admin SIKEMA]]
     * [[Daftar Keluahan]]
     * [[Statistik]]
-* [[Pengaturan]
+* [[Pengaturan]]
     * [[Kategori Potensi]]
     * [[Kategori Komplain]]
     * [[Tipe Regulasi]]
@@ -38,7 +38,8 @@
     * [[Group Pengguna]]
     * [[Pengguna]]
     * [[Aplikasi]]
-* [[Total Pengunjung]
+* [[Total Pengunjung]]
 
 ### Lainnya
 * [[Tanya Jawab]]
+* [[Sinkronisasi Data OpenSID ke OpenDK]
