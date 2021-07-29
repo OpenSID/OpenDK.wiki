@@ -10,9 +10,9 @@ Arah pengembangan OpenDK dibahas di [[Strategi OpenDK]].
 
 ### Demo
 
-Demo aplikasi OpenDK dapat dilihat di http://demo.opendk.my.id/ Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenDK/releases.
+Demo aplikasi OpenDK dapat dilihat di http://demo.opendk.or.id/ Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenDK/releases.
 
-Modul administrasi OpenDK dapat diaskses pada http://demo.opendk.my.id/index.php/login. Masukkan Username = admin@mail.com dan Password = password.
+Modul administrasi OpenDK dapat diaskses pada http://demo.opendk.or.id/index.php/login. Masukkan Username = admin@mail.com dan Password = password.
 
 
 ### Forum
