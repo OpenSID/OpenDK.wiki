@@ -1,0 +1,44 @@
+<h1 align="center">[[https://github.com/OpenSID/OpenDK/blob/master/public/icon/favicon-32x32.png|alt="Logo OpenDK"|height=100px|width=100px]]<br>Panduan OpenDK</h1>
+
+### Install dan Update
+* [[Persiapan]]
+* [[Instal]]
+* [[Update]]
+* [[Lainnya]]
+
+### Halaman Web
+* [[Lainnya]]
+
+### Halaman Admin
+* [[Dashboard]]
+* [[Informasi]]
+    * [[Prosedur]]
+    * [[Regulasi]]
+    * [[Potensi]]
+    * [[Event]]
+    * [[FAQ]]
+    * [[Form Dokumen]]
+* [[Data]]
+    * [[Kecamatan]]
+    * [[kependudukan]]
+    * [[Kesehatan]]
+    * [[Pendidikan]]
+    * [[Program Bantuan]]
+    * [[Finansial]]
+* [[Admin SIKEMA]]
+    * [[Daftar Keluahan]]
+    * [[Statistik]]
+* [[Pengaturan]
+    * [[Kategori Potensi]]
+    * [[Kategori Komplain]]
+    * [[Tipe Regulasi]]
+    * [[Jenis Penyakit]]
+    * [[Slide]]
+    * [[COA]]
+    * [[Group Pengguna]]
+    * [[Pengguna]]
+    * [[Aplikasi]]
+* [[Total Pengunjung]
+
+### Lainnya
+* [[Tanya Jawab]]
