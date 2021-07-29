@@ -41,6 +41,6 @@
 * [[Total Pengunjung]]
 
 ### Lainnya
-* [[Ikut Berkontribusi]]
+* [[Cara Ikut Mengembangkan OpenDK]]
 * [[Tanya Jawab]]
 * [[Sinkronisasi Data OpenSID ke OpenDK]]
