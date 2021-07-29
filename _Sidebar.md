@@ -44,5 +44,5 @@
 * [[Cara Ikut Mengembangkan OpenDK]]
 * [[Strategi OpenDK]]
 * [[Tanya Jawab]]
-* [[Sinkronisasi Data OpenSID ke OpenDK]]
+* [[Sinkronisasi Data]]
 * [[Tahapan Rilis]]
