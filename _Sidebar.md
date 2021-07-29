@@ -45,4 +45,4 @@
 * [[Strategi OpenDK]]
 * [[Tanya Jawab]]
 * [[Sinkronisasi Data OpenSID ke OpenDK]]
-* [[Proses Rilis]]
+* [[Tahapan Rilis]]
