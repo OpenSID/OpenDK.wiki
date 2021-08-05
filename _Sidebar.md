@@ -12,7 +12,7 @@
 ### Halaman Admin
 * [[Dashboard]]
 * [[Informasi]]
-    * [[Prosedur]]
+    * [[Prosedur](https://github.com/OpenSID/OpenDK/wiki/Kelola-Data-Prosedur)]
     * [[Regulasi]]
     * [[Potensi]]
     * [[Event]]
