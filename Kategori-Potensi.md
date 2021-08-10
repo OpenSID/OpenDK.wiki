@@ -1,0 +1,1 @@
+Potensi bisa dikelompokkan berdasarkan kategori potensi, data kategori potensi ini bisa dikelola melalui halaman administrator dengan mengakses menu Pengaturan -> Kategori Potensi kemudian akan muncul halaman data kategori potensi seperti dibawah ini :
