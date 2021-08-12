@@ -13,6 +13,6 @@
 
 ![Screen Shot 2021-08-12 at 14 25 52](https://user-images.githubusercontent.com/5483330/129155629-fe9a5263-7077-4e45-949c-dc772fc5f4e8.jpg)
 
-##Menghapus Tipe Regulasi ##
+## Menghapus Tipe Regulasi ##
 
 ![Screen Shot 2021-08-12 at 14 27 43](https://user-images.githubusercontent.com/5483330/129155855-8b5c4c4c-e5e2-441f-bb56-54b279fb2bcd.jpg)
