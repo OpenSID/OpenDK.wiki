@@ -20,6 +20,7 @@
     * [[Form Dokumen]]
 * [[Data]]
     * [[Kecamatan]]
+        * [[Profile](https://github.com/OpenSID/OpenDK/wiki/Profile)]
     * [[kependudukan]]
     * [[Kesehatan]]
     * [[Pendidikan]]
