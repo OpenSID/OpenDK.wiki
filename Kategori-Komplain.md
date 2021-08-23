@@ -8,10 +8,11 @@ menampilkan data kategori komplain bisa di akses dengan cara pilih menu pengatur
 
 ## Menambahkan kategori komplain 
 
-Untuk menambahkan data kateg
+Untuk menambahkan data kategori silakan pilih tombol tambah, seperti gambar di bawah ini
 ![tambah komplain copy](https://user-images.githubusercontent.com/5483330/130390691-aa38c424-dd95-4357-aab5-bf5dbb518667.jpg)
 
-![Screen Shot 2021-08-12 at 13 59 17](https://user-images.githubusercontent.com/5483330/129152510-8c0004b4-acad-4bfb-9561-8c8dc30a5497.jpg)
+setelah itu akan muncul formulir komplain, silakan isi data kategori komplain pada formulir tersebut dan klik tombol simpan, seperti pada gambar di bawah ini
+![formulir komplain copy](https://user-images.githubusercontent.com/5483330/130391214-00621ead-eb13-412d-ae60-4eb815defdbc.jpg)
 
 
 ## Mengubah Kategori Komplain
