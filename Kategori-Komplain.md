@@ -22,5 +22,5 @@ data yang pernah di input sebelumnya dapat di ubah di menu kategori komplain den
 setelah itu akan muncul formulir ubah, silakan isikan data yang akan di ubah pada formulir tsb, dan klik tombol simpan.
 
 ## Menghapus Kategori Komplain
-
+Untuk menghapus data kategori komplain, silakan klik tombol hapus, seperti pada gambar di bawah
 ![Screen Shot 2021-08-12 at 14 10 26](https://user-images.githubusercontent.com/5483330/129153555-6bcad14d-143e-4cd9-9f8b-9efac5a7a44d.jpg)
