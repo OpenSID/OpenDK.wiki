@@ -1,9 +1,15 @@
-Menambahkan data  Grup pengguna dengan mengklik button Create New Rule
 
-![create new rule](https://user-images.githubusercontent.com/5483330/129438360-4c3e2a53-487c-495f-af52-e20d312aad0e.jpg)
+##  Menampilkan  Grup pengguna 
+Grup pengguna di gunakan oleh perangkat admin seperti admin desa, admin kecamatan, admin lurah dan sebagainya, untuk menampilkan grup pengguna silakan akses menu pengaturan pilih grup pengguna, seperti pada gambar di bawah ini:
 
-kemudian isi data Grup pengguna, lalu jika sudah selesai kita bisa klik button Submit untuk menyimpan data grup pengguna tersebut
+![menampilkan grup pengguna copy](https://user-images.githubusercontent.com/5483330/130414736-46e7f513-e545-4225-88fb-d0c9ca6e85bc.jpg)
 
+## Menambahkan Rule ( Aturan Baru)
+Menambahkan rule bisa dengan cara pilih tombol create new rule, seperti pada gambar di bawah
+
+![rule tampil copy](https://user-images.githubusercontent.com/5483330/130415949-e389acdc-c3e5-4291-b0f8-abc2fdf8996b.jpg)
+
+kemudian isikan nama rule baru,dan klik tombol submit.seperti pada gambar di bawah ini:
 ![data rule](https://user-images.githubusercontent.com/5483330/129438380-6bf427fd-dbda-477a-b3ac-fa0a5bce9cd9.jpg)
 
 untuk merubah/mengedit data grup pengguna kita bisa klik button rubah yang berwarna biru
