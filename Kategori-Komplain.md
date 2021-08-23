@@ -17,9 +17,9 @@ setelah itu akan muncul formulir komplain, silakan isi data kategori komplain pa
 
 ## Mengubah Kategori Komplain
 
-![Screen Shot 2021-08-12 at 14 04 38](https://user-images.githubusercontent.com/5483330/129152991-306d0a16-eca3-430f-8954-bcacb4e5f0f8.jpg)
-
-![Screen Shot 2021-08-12 at 14 08 32](https://user-images.githubusercontent.com/5483330/129153287-759a1b31-57aa-47ed-97e7-6fac03594192.jpg)
+data yang pernah di input sebelumnya dapat di ubah di menu kategori komplain dengan cara klik tombol ubah seperti pada gambar di bawah 
+![ubah komplain copy](https://user-images.githubusercontent.com/5483330/130391469-98c6b035-3f53-4afa-856a-63cba758468a.jpg)
+setelah itu akan muncul formulir ubah, silakan isikan data yang akan di ubah pada formulir tsb, dan klik tombol simpan.
 
 ## Menghapus Kategori Komplain
 
