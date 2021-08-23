@@ -11,8 +11,15 @@ Lalu setelah itu akan muncul form untuk menambahkan kategori potensi, silahkan i
 
 <img src="https://i.ibb.co/RS60XCg/simpan-kategori.jpg">
 
-## Edit Dan Hapus Data Kategori
-Untuk melakukan proses edit atau delete data kategori, silahkan pilih data tersebut dengan melakukan klik tombol seperti dibawah ini :
+## Mengubah  Data Kategori
+Untuk mengubah data kategori, silakan pilih data yang akan di ubah, pilih tombol ubah sperti pada gamabr di bawah
 
-<img src="https://i.ibb.co/yhn6RRx/edit-dan-delete.jpg">
+![kategori potensi ubah copy](https://user-images.githubusercontent.com/5483330/130389160-0e7a53ff-4c5d-4870-96e8-16c65d6bafb2.jpg)
+
+setelah itu akan muncul formulir ubah, silakan input nama kategori yang akan di ubah, dan klik tombol simpan.
+
+## Mehapus  Data Kategori
+ Untuk menghapus data kategori yang pernah di input sebelumnya, silakan pilih tombol hapus seperti gambar di bawah
+
+![hapus kategori copy](https://user-images.githubusercontent.com/5483330/130389339-d7fc428a-b146-495d-9eba-5040a0534534.jpg)
 
