@@ -10,7 +10,7 @@ Untuk menambahkan data tipe regulasi silakan pilih tombol tambah seperti pada ga
 
 ![tambah regulasi copy](https://user-images.githubusercontent.com/5483330/130397645-0050076d-2fb2-41d6-8a0c-f27b03a0713c.jpg)
 
-setelah itu akan muncul formulir tambah,silahkan masukan data tipe regulasi pada formulit tersebut, dan klik tombol simpan seperti pada gambar di bawah 
+setelah itu akan muncul formulir tambah,silakan masukan data tipe regulasi pada formulit tersebut, dan klik tombol simpan seperti pada gambar di bawah 
 ![Screen Shot 2021-08-12 at 14 21 46](https://user-images.githubusercontent.com/5483330/129155050-9bff263b-0f1f-4584-b46b-5ee6dafd269d.jpg)
 
 ## Mengubah Tipe Regulasi ##
@@ -24,6 +24,6 @@ setelah itu akan muncul formulir ubah, silakan isikan data yang akan di ubah dan
 
 ## Menghapus Tipe Regulasi ##
 
-Untuk Mengubah data tipe regulasi yang pernah di input silakan pilih tombol hapus, sperti gambar di bawah ini 
+Untuk Menghapus data tipe regulasi yang pernah di input silakan pilih tombol hapus, seperti gambar di bawah ini 
 
 ![Screen Shot 2021-08-12 at 14 27 43](https://user-images.githubusercontent.com/5483330/129155855-8b5c4c4c-e5e2-441f-bb56-54b279fb2bcd.jpg)
