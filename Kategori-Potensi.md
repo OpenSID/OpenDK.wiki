@@ -5,7 +5,8 @@ Potensi bisa dikelompokkan berdasarkan kategori potensi, data kategori potensi i
 ## Menambahkan Kategori Potensi
 untuk menambahkan kategori potensi, bisa dilakukan dengan cara melakukan klik tombol tambah seperti pada gambar dibawah ini : 
 
-<img src="https://i.ibb.co/dPxprLS/tambah-kategori-potensi.jpg">
+![tambah kategori copy](https://user-images.githubusercontent.com/5483330/130389557-ee3d6735-b3b7-490a-a9f0-1f412208b09c.jpg)
+
 
 Lalu setelah itu akan muncul form untuk menambahkan kategori potensi, silahkan isi nama kategori dan klik tombol simpan.
 
