@@ -1,6 +1,6 @@
 Potensi bisa dikelompokkan berdasarkan kategori potensi, data kategori potensi ini bisa dikelola melalui halaman administrator dengan mengakses menu Pengaturan -> Kategori Potensi kemudian akan muncul halaman data kategori potensi seperti di bawah ini :
 
-<img src="https://i.ibb.co/LkQD87c/list-kategori-potensi.jpg">
+![menampilkan kategori pitensi copy](https://user-images.githubusercontent.com/5483330/130389938-409c4a68-fba0-42d9-b490-c3c53b2a0f53.jpg)
 
 ## Menambahkan Kategori Potensi
 untuk menambahkan kategori potensi, bisa dilakukan dengan cara melakukan klik tombol tambah seperti pada gambar dibawah ini : 
@@ -10,7 +10,7 @@ untuk menambahkan kategori potensi, bisa dilakukan dengan cara melakukan klik to
 
 Lalu setelah itu akan muncul form untuk menambahkan kategori potensi, silakan isi nama kategori dan klik tombol simpan.
 
-<img src="https://i.ibb.co/RS60XCg/simpan-kategori.jpg">
+![formulir tambah copy](https://user-images.githubusercontent.com/5483330/130389810-8cad6d19-d63b-4565-924e-1d7ff2158cd6.jpg)
 
 ## Mengubah  Data Kategori
 Untuk mengubah data kategori, silakan pilih data yang akan di ubah, pilih tombol ubah sperti pada gambar di bawah
