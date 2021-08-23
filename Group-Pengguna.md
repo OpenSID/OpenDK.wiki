@@ -14,12 +14,12 @@ kemudian isikan nama rule baru,dan klik tombol submit untuk menyimpan data yang 
 
 ## Mengubah Grup Pengguna 
 
-untuk merubah/mengedit data grup pengguna kita bisa klik tombol ubah yang berwarna biru, kemudian akan muncul formulir ubah, silakan masukan data pengguna yang  akan di ubah dan klik tombol simpan, untuk memproses data yng telah di ubah.seperti gambar di bawah:
+Untuk merubah/mengedit data grup pengguna kita bisa klik tombol ubah yang berwarna biru, kemudian akan muncul formulir ubah, silakan masukan data pengguna yang  akan di ubah dan klik tombol simpan, untuk memproses data yng telah di ubah.seperti gambar di bawah:
 
 ![ubah rule copy](https://user-images.githubusercontent.com/5483330/130416892-ed88062b-c33b-48a7-97f1-85c631e1d7c3.jpg)
 
 ## Menghapus Data Grup Pengguna 
 
-untuk menghapus data grup pengguna yang sebelumnya pernah di input silakan klik tombol hapus yang berwarna merah, seperti pada gambar di bawah:
+Untuk menghapus data grup pengguna yang sebelumnya pernah di input silakan klik tombol hapus yang berwarna merah, seperti pada gambar di bawah:
 
-![hapus grup pengguna](https://user-images.githubusercontent.com/5483330/129438515-146cb866-f014-4cab-a948-269339b77cdc.jpg)
+![hapus pengguna copy](https://user-images.githubusercontent.com/5483330/130417663-a6ed6daa-f06c-4309-95c8-7f528c202bf2.jpg)
