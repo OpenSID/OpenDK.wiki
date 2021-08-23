@@ -1,6 +1,7 @@
 ## Menampilkan Jenis Penyakit ##
 
-![Screen Shot 2021-08-12 at 14 30 14](https://user-images.githubusercontent.com/5483330/129156217-c6f5a41e-4131-427a-a23f-a52cb2029f9f.jpg)
+
+![menampilkan jenis penyakit copy](https://user-images.githubusercontent.com/5483330/130399275-cd6bb847-e35a-48cc-aeb6-f2e0f76b7538.jpg)
 
 ## Menambahkan Jenis Penyakit ##
 
