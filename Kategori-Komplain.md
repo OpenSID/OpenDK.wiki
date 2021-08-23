@@ -1,13 +1,15 @@
 
 
-## Menampilkan Category Complain
+## Menampilkan Kategori Komplain
 
-![Screen Shot 2021-08-12 at 13 54 10](https://user-images.githubusercontent.com/5483330/129151781-7a8fc97f-929c-4bdb-a87a-19fdd1942a8c.jpg)
+menampilkan data kategori komplain bisa di akses dengan cara pilih menu pengaturan klik data kategori komplain kemudian akan muncul halaman data kategori komplain seperti di bawah ini :
+![menaampilkan komplain copy](https://user-images.githubusercontent.com/5483330/130390183-d9021266-d53d-4257-ac06-8d625afc5ff2.jpg)
 
 
 ## Menambahkan kategori komplain 
 
-![Screen Shot 2021-08-12 at 13 58 31](https://user-images.githubusercontent.com/5483330/129152171-1856bf60-7f7b-44f1-926f-655406f8eb93.jpg)
+Untuk menambahkan data kateg
+![tambah komplain copy](https://user-images.githubusercontent.com/5483330/130390691-aa38c424-dd95-4357-aab5-bf5dbb518667.jpg)
 
 ![Screen Shot 2021-08-12 at 13 59 17](https://user-images.githubusercontent.com/5483330/129152510-8c0004b4-acad-4bfb-9561-8c8dc30a5497.jpg)
 
