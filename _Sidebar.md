@@ -21,6 +21,8 @@
 * [[Data]]
     * [[Kecamatan]]
         * [Profile](https://github.com/OpenSID/OpenDK/wiki/Profile)
+        * [Data Umum ](https://github.com/OpenSID/OpenDK/wiki/Data-Umum)
+        * [Data Desa](https://github.com/OpenSID/OpenDK/wiki/Data-Desa)
     * [[kependudukan]]
     * [[Kesehatan]]
     * [[Pendidikan]]
