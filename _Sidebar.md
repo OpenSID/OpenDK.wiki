@@ -27,6 +27,10 @@
         * [Penduduk](https://github.com/OpenSID/OpenDK/wiki/Penduduk)
         * [keluarga](https://github.com/OpenSID/OpenDK/wiki/Keluarga)
     * [[Kesehatan]]
+       * [Aki Dan AKB ](https://github.com/OpenSID/OpenDK/wiki/Data-AKI-Dan-AKB)
+       * [Imunisasi](https://github.com/OpenSID/OpenDK/wiki/Imunisasi)
+       * [Epidemi Penyakit](https://github.com/OpenSID/OpenDK/wiki/Epidemi-Penyakit)
+       * [Toilet dan Sanitasi](https://github.com/OpenSID/OpenDK/wiki/Toilet-Dan-Sanitasi)
     * [[Pendidikan]]
     * [[Program Bantuan]]
     * [[Finansial]]
