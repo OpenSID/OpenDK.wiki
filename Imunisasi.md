@@ -1,1 +1,13 @@
--
+Menu imunisasi di gunakan untuk menampilkan data desa, cakupan imunisasi, bulan, dan tahun. Untuk mengakses data imunisasi silakan untuk memilih main menu, pilih data, pilih kesehatan dan centang imunisasi, maka menu imunisasi akan di tampilkan. Seperti gambar di bawah:
+
+![imunisasi](https://user-images.githubusercontent.com/5483330/131204334-58057eb8-b4c5-4ac8-9f36-9b556a275bb1.jpg)
+
+## Import Data Imunisasi 
+
+Import di gunakan untuk menampilkan data pada halaman awal imunisasi, untuk menampilkan data tersebut silakan pilih tombol import seperti gambar di bawah:
+
+![import imunisasi](https://user-images.githubusercontent.com/5483330/131204398-b1d222ac-6ec6-49d6-a558-477ab7b0eefb.jpg)
+
+Setelah itu akan muncul formulir import imunisasi, #1 sebelum klik tombol import hal yang harus di lakukan yaitu download data terlebih dahulu,#2 telusuri file dowmload pada file explorer kemudian pilih, #3 Klik tombol import untuk memproses data tersebut. Lihat gambar di bawah:
+
+![form import data imunisasi](https://user-images.githubusercontent.com/5483330/131204513-97bcc4d7-4543-49c1-8cae-59a5a481b8bc.jpg)
