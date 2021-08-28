@@ -32,6 +32,10 @@
        * [Epidemi Penyakit](https://github.com/OpenSID/OpenDK/wiki/Epidemi-Penyakit)
        * [Toilet dan Sanitasi](https://github.com/OpenSID/OpenDK/wiki/Toilet-Dan-Sanitasi)
     * [[Pendidikan]]
+      * [Tingkat Pendidikan](https://github.com/OpenSID/OpenDK/wiki/Tingkat-Pendidikan)
+      * [Siswa Putus Sekolah](https://github.com/OpenSID/OpenDK/wiki/Siswa-putus-Sekolah)
+      * [Fasilitas Paud](https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud)
+
     * [[Program Bantuan]]
     * [[Finansial]]
 * [[Admin SIKEMA]]
