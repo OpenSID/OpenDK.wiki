@@ -1,4 +1,4 @@
-Menu imunisasi di gunakan untuk menampilkan data desa, cakupan imunisasi, bulan, dan tahun. Untuk mengakses data imunisasi silakan untuk memilih main menu, pilih data, pilih kesehatan dan centang imunisasi, maka menu imunisasi akan di tampilkan. Seperti gambar di bawah:
+Menu imunisasi di gunakan untuk menampilkan data desa, cakupan imunisasi, bulan, dan tahun. Untuk mengakses data imunisasi silakan untuk memilih main menu,#1 pilih data,#2 pilih kesehatan dan centang imunisasi, maka menu imunisasi akan di tampilkan. Seperti gambar di bawah:
 
 ![imunisasi](https://user-images.githubusercontent.com/5483330/131204334-58057eb8-b4c5-4ac8-9f36-9b556a275bb1.jpg)
 
