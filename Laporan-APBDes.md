@@ -11,7 +11,7 @@ Import di gunakan untuk menampilkan data pada halaman awal laporan APBDes, untuk
 
 Setelah itu akan muncul formulir import laporan APBDes #1 sebelum klik tombol import hal yang harus di lakukan yaitu download data terlebih dahulu,#2 telusuri file download pada file explorer kemudian pilih, #3 Klik tombol import untuk memproses data tersebut. Lihat gambar di bawah:
 
-![form import laporan apdbes](https://user-images.githubusercontent.com/5483330/131236481-e465ac25-ba20-4a96-867f-c9c2720a44e3.jpg)
+![form import l](https://user-images.githubusercontent.com/5483330/131236513-1f46c598-5961-4c9b-8ac5-40757ba9fea9.jpg)
 
 
 
