@@ -12,3 +12,8 @@ setelah itu akan muncul halaman import ,#1 klik tulisan unduh kemudian simpan da
 
 ![form import](https://user-images.githubusercontent.com/5483330/131099241-51f91be4-38c6-4191-972e-1b22d4433b1f.jpg)
 
+Berikut merupakan contoh data yang di tampilkan di halaman penduduk setelah di import:
+
+![contoh data import ](https://user-images.githubusercontent.com/5483330/131238292-6b46f4cd-a51d-47ed-aa93-2cf70036c5bc.jpg)
+
+
