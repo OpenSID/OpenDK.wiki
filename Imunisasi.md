@@ -16,3 +16,17 @@ Berikut ini contoh data import yang di tampilkan pada halaman imunisasi
 
 ![contoh import imuniasi](https://user-images.githubusercontent.com/5483330/131238578-6807ea5f-f315-4fbc-9c6a-2565c732134a.jpg)
 
+## Mengubah Data Imunisasi
+
+Data imunisasi yang telah di import dapat di ubah kembali dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah seperti gambar di bawah:
+
+![ubah imunisasi](https://user-images.githubusercontent.com/5483330/131238646-e424e68e-2436-433f-915f-6b10932744d0.jpg)
+ 
+
+Setelah itu akan muncul formulir ubah data imunisasi, silakan masukan data yang akan di ubah dan klik tombol simpan untuk memproses data yang telah di ubah tersebut.
+
+## Menghapus Data Imunisasi
+
+Untuk menghapus data imunisasi silakan pilih data yang akan di hapus, kemudian pilih tombol hapus, seperti pada gambar di bawah:
+
+![hapus imunisasi](https://user-images.githubusercontent.com/5483330/131238681-4f8bcfbe-b5bf-4e56-970b-683f4f7bd65c.jpg)
