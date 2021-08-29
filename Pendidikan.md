@@ -4,4 +4,4 @@ Menu pendidikan di gunakan untuk menampilkan data tingkat pendidikan, data siswa
 
 2. Siswa putus sekolah:https://github.com/OpenSID/OpenDK/wiki/Siswa-putus-Sekolah
 
-3.fasilitas paud:https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud
+3. fasilitas paud:https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud
