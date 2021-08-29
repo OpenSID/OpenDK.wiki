@@ -8,3 +8,9 @@ Import di gunakan untuk menampilkan data pada halaman awal APBDes, untuk menampi
 
 ![import apbdes](https://user-images.githubusercontent.com/5483330/131235572-32fcc2de-938f-4b22-86d8-b95aedccd064.jpg)
 
+Setelah itu akan muncul formulir import APBDes #1 sebelum klik tombol import hal yang harus di lakukan yaitu download data terlebih dahulu,#2 telusuri file download pada file explorer kemudian pilih, #3 Klik tombol import untuk memproses data tersebut. Lihat gambar di bawah:
+
+![import data apbdes](https://user-images.githubusercontent.com/5483330/131236180-3974b885-30dc-41ba-bf87-a6fad56da692.jpg)
+
+
+
