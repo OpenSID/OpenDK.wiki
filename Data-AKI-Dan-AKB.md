@@ -13,4 +13,7 @@ Setelah itu akan muncul formulir import AKI dan AKB, #1 sebelum klik tombol impo
 
 ![form import](https://user-images.githubusercontent.com/5483330/131204033-30577802-bf81-4aff-89cf-38d1b10422bf.jpg)
 
+berikut ini merupakan contoh data hasil import yang di tampilkan pada halaman AKI dan AKB 
+
+![contoh data import aki](https://user-images.githubusercontent.com/5483330/131238402-2f1ecf17-2804-4793-afca-70a9620f5134.jpg)
 
