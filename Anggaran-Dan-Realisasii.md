@@ -18,7 +18,7 @@ Berikut ini adalah contoh data import yang di tampilkan pada halaman awal menu a
 
 ## Mengubah Data Anggaran Dan Realisasi
 
-Data anggaran dan realisasi yang telah di import dalam di ubah dengan cara pilih data yng akan di ubah kemudian pilih tombol ubah seperti gambar di bawah ini:
+Data anggaran dan realisasi yang telah di import dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti gambar di bawah ini:
 
 ![ubah data realisai](https://user-images.githubusercontent.com/5483330/131235358-75e294a0-fb4b-4bb4-8755-951337e5ddef.jpg)
 
