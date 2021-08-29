@@ -12,3 +12,8 @@ Setelah itu akan muncul formulir import anggaran dan realisasi, #1 sebelum klik 
 
 ![form import anggaran](https://user-images.githubusercontent.com/5483330/131235276-069adae1-bfa9-4612-a654-f3ff7008be6a.jpg)
 
+Berikut ini adalah contoh data import yang di tampilkan pada halaman awal menu anggaran dan realisasi
+
+![contoh data ](https://user-images.githubusercontent.com/5483330/131235312-c1303c91-ed23-4fe2-a43a-332fd09f3bc5.jpg)
+
+
