@@ -42,7 +42,7 @@
       * [APBDes](https://github.com/OpenSID/OpenDK/wiki/APBDes)
       * [Laporan APBDes](https://github.com/OpenSID/OpenDK/wiki/Laporan-APBDes)
 * [[Admin SIKEMA]]
-    *[Daftar Keluhan](https://github.com/OpenSID/OpenDK/wiki/Daftar-Keluhan)
+    *[[Daftar Keluhan](https://github.com/OpenSID/OpenDK/wiki/Daftar-Keluhan)]
     * [[Statistik]]
 * [[Pengaturan]]
     * [[Kategori Potensi]]
