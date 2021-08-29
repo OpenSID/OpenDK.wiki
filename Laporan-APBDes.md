@@ -9,7 +9,7 @@ Import di gunakan untuk menampilkan data pada halaman awal laporan APBDes, untuk
 
 ![import laporan apbdes](https://user-images.githubusercontent.com/5483330/131236418-dc48b6ed-6524-49c2-92f8-496e3e35e592.jpg)
 
-Setelah itu akan muncul formulir import laporan APBDes #1 sebelum klik tombol import hal yang harus di lakukan yaitu download data terlebih dahulu,#2 telusuri file download pada file explorer kemudian pilih, #3 Klik tombol import untuk memproses data tersebut. Lihat gambar di bawah:
+Setelah itu akan muncul formulir import laporan APBDes #1 sebelum klik tombol import hal yang harus di lakukan yaitu unduh data terlebih dahulu,#2 telusuri file unduh pada file explorer kemudian pilih, #3 Klik tombol import untuk memproses data tersebut. Lihat gambar di bawah:
 
 ![form import l](https://user-images.githubusercontent.com/5483330/131236513-1f46c598-5961-4c9b-8ac5-40757ba9fea9.jpg)
 
