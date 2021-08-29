@@ -17,3 +17,18 @@ berikut ini merupakan contoh data hasil import yang di tampilkan pada halaman AK
 
 ![contoh data import aki](https://user-images.githubusercontent.com/5483330/131238402-2f1ecf17-2804-4793-afca-70a9620f5134.jpg)
 
+## Mengubah Data Aki dan AKB 
+
+Data yng telah di import dapat di ubah dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah, seperti gambar di bawah:
+
+![ubah aki](https://user-images.githubusercontent.com/5483330/131238489-4e913c8d-a835-4732-b6d6-46e425c7f3e8.jpg)
+
+Setelah itu akan muncul formulir ubah data AKI dan AKB, silakan masukan data yang akan di ubah pada formulir tersebut, kemudian pilih tombol simpan untuk memproses data tersebut.
+
+## Menghapus Data AKI dan AKB
+
+Untuk menghapus data AKI dan  AKB silakan pilih data yang akan di hapus, kemudian pilih tombol hapus, seperti gambar di bawah:
+
+![hapus aki](https://user-images.githubusercontent.com/5483330/131238540-e75a606d-690c-4294-bfcf-5e81cf4385bb.jpg)
+
+
