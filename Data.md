@@ -8,8 +8,8 @@ kependudukan   : https://github.com/OpenSID/OpenDK/wiki/kependudukan
 
 Kesehatan      : https://github.com/OpenSID/OpenDK/wiki/Kesehatan
 
-pendidikan     : https://github.com/OpenSID/OpenDK/wiki/Pendidikan
+pendidikan      : https://github.com/OpenSID/OpenDK/wiki/Pendidikan
 
 program bantuan : https://github.com/OpenSID/OpenDK/wiki/Program-Bantuan
 
-Fiansial        : 
+Fiansial        : https://github.com/OpenSID/OpenDK/wiki/Finansial
