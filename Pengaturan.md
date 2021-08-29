@@ -10,7 +10,7 @@ Menu pengaturan terdiri dari:
 
 5. Slide:https://github.com/OpenSID/OpenDK/wiki/Slide
 
-6.COA:https://github.com/OpenSID/OpenDK/wiki/COA
+6. COA:https://github.com/OpenSID/OpenDK/wiki/COA
 
 7. Grup pengguna:https://github.com/OpenSID/OpenDK/wiki/Group-Pengguna
 
