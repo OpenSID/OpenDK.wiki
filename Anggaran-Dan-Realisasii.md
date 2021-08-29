@@ -16,4 +16,19 @@ Berikut ini adalah contoh data import yang di tampilkan pada halaman awal menu a
 
 ![contoh data ](https://user-images.githubusercontent.com/5483330/131235312-c1303c91-ed23-4fe2-a43a-332fd09f3bc5.jpg)
 
+## Mengubah Data Anggaran Dan Realisasi
+
+Data anggaran dan realisasi yang telah di import dalam di ubah dengan cara pilih data yng akan di ubah kemudian pilih tombol ubah seperti gambar di bawah ini:
+
+![ubah data realisai](https://user-images.githubusercontent.com/5483330/131235358-75e294a0-fb4b-4bb4-8755-951337e5ddef.jpg)
+
+Setelah itu akan muncul formulir ubah, silakan masukan data yang akan di ubah kemudian pilih tombol simpan untuk memproses data yag telah di ubah tersebut.
+
+## Menghapus Data Anggaran Dan Realisasi
+
+Untuk menghapus data anggaran dan realisasi silakan pilih data yang akan di hapus, kemudian pilih tombol hapus seperti gambar di bawah:
+
+![hapus data realisasi](https://user-images.githubusercontent.com/5483330/131235387-2207e6b5-d9a7-41fe-afce-3f89c21b4edf.jpg)
+
+
 
