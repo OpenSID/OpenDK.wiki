@@ -11,3 +11,8 @@ Import di gunakan untuk menampilkan data pada halaman awal imunisasi, untuk mena
 Setelah itu akan muncul formulir import imunisasi, #1 sebelum klik tombol import hal yang harus di lakukan yaitu download data terlebih dahulu,#2 telusuri file dowmload pada file explorer kemudian pilih, #3 Klik tombol import untuk memproses data tersebut. Lihat gambar di bawah:
 
 ![form import data imunisasi](https://user-images.githubusercontent.com/5483330/131204513-97bcc4d7-4543-49c1-8cae-59a5a481b8bc.jpg)
+
+Berikut ini contoh data import yang di tampilkan pada halaman imunisasi
+
+![contoh import imuniasi](https://user-images.githubusercontent.com/5483330/131238578-6807ea5f-f315-4fbc-9c6a-2565c732134a.jpg)
+
