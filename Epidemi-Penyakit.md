@@ -13,5 +13,22 @@ Setelah itu akan muncul formulir import AKI dan AKB, #1 sebelum klik tombol impo
 
 ![form import epidemi](https://user-images.githubusercontent.com/5483330/131204866-1ce13d45-81ea-4e7f-b1da-c0aa7f19aa5e.jpg)
 
+Berikut ini merupakan contoh data import epidemipenyakit yang di tampilkan pada halaman epidemi penyakit 
+
+![contoh epidemi penyakit](https://user-images.githubusercontent.com/5483330/131286872-a1a99ed1-d052-4944-bcfd-e0a9497f2d42.jpg)
+
+## Mengubah Data Epidemi Penyakit 
+
+Data yang telah di import dapat di ubah kembali dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah seperti gambar di bawah:
+
+![ubah epidemi](https://user-images.githubusercontent.com/5483330/131287149-e7950bad-4bc9-47a3-a0d3-e7397814fa0b.jpg)
+
+Setelah itu akan muncul formulir ubah data epidemi penyakit, silakan masukan data yang akan di ubah kemudian klik tombol simpan untuk memproses data yang telah di ubah.
+
+## Menghapus Data Epidemi Penyakit 
+
+Untuk menghapus data epidemi penyakit, silakan pilih data yang akan di ubah kemudian pilih tombol hapus, seperti pada gambar di bawah:
+
+![hapus data epidemi](https://user-images.githubusercontent.com/5483330/131287403-e78db1e6-b021-43de-877a-bc5ce2ef05f2.jpg)
 
 
