@@ -1,4 +1,4 @@
-Menu finansial di gunakan untuk menampilkan data anggaran dan realisasi,APBDes, dan laporan APBDes. Berikut merupakan sub menu finansial:
+Menu finansial di gunakan untuk menampilkan data anggaran dan realisasi, APBDes, dan laporan APBDes. Berikut merupakan sub menu finansial:
 
 ## 1. Anggaran dan realisasi
 
