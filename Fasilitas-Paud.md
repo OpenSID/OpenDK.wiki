@@ -1,4 +1,4 @@
-Fasilitas , digunakan untuk menampilkan data jumlah paud, jumlah guru,jumlah siswa dalam setiap tahun dan semester. Untuk mengakses fasilitas paud  silakan untuk memilih main menu, pilih data kemudian pilih pendidikan dan centang fasilitas paud , maka data fasilitas paud  akan di tampilkan. Seperti gambar di bawah:
+Fasilitas digunakan untuk menampilkan data jumlah paud, jumlah guru, jumlah siswa dalam setiap tahun dan semester. Untuk mengakses fasilitas paud  silakan untuk memilih main menu, pilih data kemudian pilih pendidikan dan centang fasilitas paud , maka data fasilitas paud  akan di tampilkan. Seperti gambar di bawah:
 
 ![menampilkan fasilitas paud](https://user-images.githubusercontent.com/5483330/131209988-a3a2ff18-0f94-47a0-be36-4751b1152003.jpg)
 
