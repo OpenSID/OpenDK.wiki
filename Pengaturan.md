@@ -1,19 +1,46 @@
-Menu pengaturan terdiri dari:
+Menu pengaturan di gunakan untuk menampilkan data kategori potensi, kategori komplain, tipe regulasi, jenis penyakit, slide, COA, grup pengguna dan pengguna.berikut ini merupakan sub menu dari menupengaturan
 
-1. kategori potensi:https://github.com/OpenSID/OpenDK/wiki/Kategori-Potensi
+## 1. kategori potensi
+Menu kategori potensi di gunakan untuk menampilkan data potensi suatu daerah untuk melihat menu kategori potensi silakan klik link di bawah ini:
+[Kategori potensi](https://github.com/OpenSID/OpenDK/wiki/Kategori-Potensi)
 
-2. Kategori komplain:https://github.com/OpenSID/OpenDK/wiki/Kategori-Komplain
+## 2. Kategori komplain
 
-3. Tipe regulasi : https://github.com/OpenSID/OpenDK/wiki/Tipe-Regulasi
+Menu kategori komplain di gunakan untuk menampilkan data komplain berdasarkan kategori, untuk melihat menu kategori komplain silakan klik link di bawah:
 
-4. Jenis penyakit:https://github.com/OpenSID/OpenDK/wiki/Jenis-Penyakit
+[kategori komplain](https://github.com/OpenSID/OpenDK/wiki/Kategori-Komplain)
 
-5. Slide:https://github.com/OpenSID/OpenDK/wiki/Slide
+## 3. Tipe regulasi 
 
-6. COA:https://github.com/OpenSID/OpenDK/wiki/COA
+Menu tipe regulasi di gunakan untuk menampilkan data regulasi berdasrkan kategori untuk melihat menu tipe regulasi silakan klik link di bawah ini:
 
-7. Grup pengguna:https://github.com/OpenSID/OpenDK/wiki/Group-Pengguna
+[Tipe Regulasi]( https://github.com/OpenSID/OpenDK/wiki/Tipe-Regulasi)
 
-8. Pengguna:https://github.com/OpenSID/OpenDK/wiki/Pengguna
+## 4. Jenis penyakit
 
-9. Aplikasi:https://github.com/OpenSID/OpenDK/wiki/Aplikasi
+Menu jenis penyakit di gunakan untuk menampilkan data nama penyakit, untuk melihat menu jenis penyakit silakan klik link di bawah ini:
+[Data Jenis Penyakit](https://github.com/OpenSID/OpenDK/wiki/Jenis-Penyakit)
+
+## 5. Slide
+
+Slide di gunakan untuk menampilkan gambar pada halaman web, untuk melihat menu slide silakan untuk klik link di bawah ini:
+
+[Slide](https://github.com/OpenSID/OpenDK/wiki/Slide)
+## 6. COA
+
+Menu COA di gunakan untuk menampilkan data no akun, dan nama akun, untuk melihat menu COA silakan untuk klik link di bawah ini:
+
+
+[COA](https://github.com/OpenSID/OpenDK/wiki/COA)
+
+## 7. Grup pengguna
+
+Menu grup pengguna di gunakan untuk menampilkan data nama admin dan kode admin, untuk melihat menu grup pengguna silakan klik link di bawah ini:
+
+[Grup pengguna](https://github.com/OpenSID/OpenDK/wiki/Group-Pengguna)
+
+## 8. Pengguna
+Menu pengguna di gunakan untuk menampilkan data pengguna sepeti nama, alamat, status, dan lain sebagainya. Untuk melihat data pengguna silakan klik  link di bawah ini:
+
+[Pengguna]( https://github.com/OpenSID/OpenDK/wiki/Pengguna)
+## 9. Aplikasi:https://github.com/OpenSID/OpenDK/wiki/Aplikasi
