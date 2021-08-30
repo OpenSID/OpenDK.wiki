@@ -1,7 +1,24 @@
 Menu pendidikan di gunakan untuk menampilkan data tingkat pendidikan, data siswa putus sekolah, dan data fasilitas paud. Berikut merupakan sub menu dari menu kesehatan:
 
-1. Tingkat pendidikan:https://github.com/OpenSID/OpenDK/wiki/Tingkat-Pendidikan
+## 1. Tingkat pendidikan
 
-2. Siswa putus sekolah:https://github.com/OpenSID/OpenDK/wiki/Siswa-putus-Sekolah
+Data tingkat pendidikan di gunakan untuk menampilkan data tingkat pendidikan pada suatu desa seperti gambar di bawah:
 
-3. fasilitas paud:https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud
+![localhost 8000-opendkTingkatPendidikan(1)](https://user-images.githubusercontent.com/5483330/131309882-0123519f-99c9-40f5-b197-e622247962d5.png)
+
+Referensi: [Tingkat Pendidikan](https://github.com/OpenSID/OpenDK/wiki/Tingkat-Pendidikan)
+
+## 2. Siswa putus sekolah
+Data siswa putus sekolah di gunakan untuk menampilkan data siswa yang putus sekolah  per jenjang pendidikan seperti gambar di bawah
+
+![localhost 8000-opendkAnakPutusSekolah(1)](https://user-images.githubusercontent.com/5483330/131310230-7e1e16c5-060b-46cb-86b2-852366b00f57.png)
+
+Referensi:[Data Siswa Putus Sekolah](https://github.com/OpenSID/OpenDK/wiki/Siswa-putus-Sekolah)
+
+## 3. fasilitas Paud
+
+Data fasilitas paud di gunakan untuk menampilkan data jumlah paud, jumlah guru dan jumlah siswa pada suatu daerah, seperti gambar di bawah:
+
+![localhost 8000-opendkFasilitasPAUD(1)](https://user-images.githubusercontent.com/5483330/131310581-8c7b136e-0fc2-4119-a674-02e62326c155.png)
+
+https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud
