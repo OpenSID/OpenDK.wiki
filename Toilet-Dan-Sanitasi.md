@@ -12,5 +12,23 @@ Setelah itu akan muncul formulir import toilet dan sanitasi #1 sebelum klik tomb
 
 ![form import toilet 1](https://user-images.githubusercontent.com/5483330/131209851-2e2942a4-886c-445b-ae3b-b4179ead0398.jpg)
 
+Berikut Merupakan  contoh data import yang  di tampilkan pada halaman toilet dan sanitasi
 
+![contoh data toilet](https://user-images.githubusercontent.com/5483330/131287661-906b5842-1c93-495a-ba15-a9957859de4e.jpg)
+
+
+## Mengubah Data Toilet Dan Sanitasi
+
+Data import yang di tampilkan di halaman toilet dan sanitasi dapat di ubah kembali dengan cara pilih data yag akan di ubah kemudian pilih tombol ubah, seperti gambar berikut:
+
+![edit toilet](https://user-images.githubusercontent.com/5483330/131287921-ef34da0d-f52c-43d0-84d4-caea2469d349.jpg)
+
+Setelah itu akan muncul formulir edit, silakan masukan data yang akan di ubah kemudian klik tombol simpan untuk memproses data yang telah di ubah.
+
+## Menghapus Data Toilet dan Sanitasi 
+
+Untuk menghapus data toilet dan sanitasi silakan untuk memilih data kemudian pilih tombol hapus, seperti gambar di bawah:
+
+![hapus toilet](https://user-images.githubusercontent.com/5483330/131288092-532c28ad-fd9d-4e5f-8ee0-c8f722cfb4ae.jpg)
+ 
 
