@@ -12,4 +12,23 @@ Setelah itu akan muncul formulir import fasilitas paud, #1 sebelum klik tombol i
 
 ![form import fasilitas paud](https://user-images.githubusercontent.com/5483330/131210165-226e5907-30a2-429d-a946-4094a97ab626.jpg)
 
+Berikut ini merupakan contoh data import yang telah di tampilkan pada halaman fasilitas paud 
+
+![contoh fasilitas paud](https://user-images.githubusercontent.com/5483330/131297186-90176243-c1df-4827-a3d7-7d66947ca74b.jpg)
+
+
+## Mengubah Data Fasilitas Paud 
+
+Data import yang telah di tampilkan pada halaman fasilitas paud dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti pada gambar di bawah:
+
+![ubah data paud](https://user-images.githubusercontent.com/5483330/131297436-f202159e-6886-47e1-a4c2-5f09d3b62563.jpg)
+
+Setelah itu akan muncul formulir ubah data fasilitas paud, silakan masukan data yang akan di ubah kemudian pilih tombol simpan untuk memproses data tersebut.
+
+##  Menghapus Data Fasilitas Paud
+
+Untuk menghapus data fasilitas paud silakan pilih data yang akan di hapus kemudian pilih tombol hapus, seperti gambar di bawah:
+
+![hapus paud](https://user-images.githubusercontent.com/5483330/131297654-7b0713dc-b8fe-4649-9e73-e5e4e537501c.jpg)
+
 
