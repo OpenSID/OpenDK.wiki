@@ -12,5 +12,25 @@ Setelah itu akan muncul formulir import APBDes #1 sebelum klik tombol import hal
 
 ![import data apbdes](https://user-images.githubusercontent.com/5483330/131236180-3974b885-30dc-41ba-bf87-a6fad56da692.jpg)
 
+Berikut ini merupakan contoh data import yang di tampilkan pada halaman APBDes
+
+![contoh data apbdes](https://user-images.githubusercontent.com/5483330/131298372-76c1ccd6-0e8b-4b46-bf6c-21135a1fbabb.jpg)
+
+## Mengubah Data APBDes
+
+Data import yang di tampilkan pada halaman APBDes dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti gambar di bawah:
+
+![ubahdata apbdes](https://user-images.githubusercontent.com/5483330/131298777-ad279da8-cd1c-4a9d-b6f0-4bb947829b18.jpg)
+
+Setelah itu akan muncul halaman ubah data APBDes, silakan masukan data yang akan di ubah dan pilih tombol simpan untuk menyimpan perubahan data tersebut.
+
+## Menghapus Data APBDes
+
+Untuk menghapus data APBDes silakan pilih data APBDes kemudian pilih tombol hapus seperti gambar di bawah:
+
+![hapus data apbdes](https://user-images.githubusercontent.com/5483330/131299067-6c3677d6-d02d-4633-990b-c12274cd0d27.jpg)
+
+
+
 
 
