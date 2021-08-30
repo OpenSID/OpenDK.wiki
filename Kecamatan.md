@@ -1,7 +1,7 @@
 Menu kecamatan di gunakan untuk menampilkan data profil kecamatan, data umum kecamatan seperti ( data wilayah, batas wilayah jumlah sarana kesehatan dan jumlah sarana pendidikan)  dan data desa meliputi nama desa dan luas wilayah desa.
 berikut merupakan sub menu dari menu kecamata.
 
-## 1. profil
+## 1. Profil
 Menu profil di gunakan untuk menampilkan data camat, nama kecamatan dan lain sebagainya seperti gambar di bawah
 
 ![localhost 8000-opendkUbahProfil](https://user-images.githubusercontent.com/5483330/131305953-9292233b-ac16-4b1b-9e1a-ae6ccc53390e.png)
