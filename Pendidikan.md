@@ -21,4 +21,4 @@ Data fasilitas paud di gunakan untuk menampilkan data jumlah paud, jumlah guru d
 
 ![localhost 8000-opendkFasilitasPAUD(1)](https://user-images.githubusercontent.com/5483330/131310581-8c7b136e-0fc2-4119-a674-02e62326c155.png)
 
-https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud
+Referensi: [Fasilitas Paud](https://github.com/OpenSID/OpenDK/wiki/Fasilitas-Paud)
