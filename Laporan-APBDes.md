@@ -13,5 +13,20 @@ Setelah itu akan muncul formulir import laporan APBDes #1 sebelum klik tombol im
 
 ![form import l](https://user-images.githubusercontent.com/5483330/131236513-1f46c598-5961-4c9b-8ac5-40757ba9fea9.jpg)
 
+Berikut ini merupakan contoh data import yang di tampilkan pada halaman Laporan APBDes
+
+![contoh data laporan apbdes](https://user-images.githubusercontent.com/5483330/131299507-264f1a8f-fccf-4070-87de-755644aac74e.jpg)
+
+## Menghapus Data Laporan APBDes
+
+Data import yang telah di tampilkan dapat di hapus kembali dengan carapilih data yang akan di hapus kemudian pilih tombol hapus, seperti gambar di bawah:
+
+![hapus data laporan](https://user-images.githubusercontent.com/5483330/131299772-0ecf8f9d-d9c8-49ee-bc96-9ee95bfd6d4f.jpg)
+
+## Unduh Data Laporan APBDes
+
+Untuk melihat Laporan APBDes bisa dengan cara unduh data laporan seperti gambar di bawah:
+
+![undh laporan](https://user-images.githubusercontent.com/5483330/131299960-32942908-edee-4f0a-bc23-f2e4156268d4.jpg)
 
 
