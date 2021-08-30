@@ -1,6 +1,9 @@
-Menu informasi terdiri dari menu 
+Menu informasi di gunakan untuk menampilkan data prosedur, regulasi, potensi, event, FAQ dan form dokumen, berikut merupakan sub menu dari menu informasi: 
 
-prosedur       : https://github.com/OpenSID/OpenDK/wiki/Kelola-Data-Prosedur
+## 1 Prosedur  
+
+Menu prosedur di gunakan untuk menampilkan data 
+     : https://github.com/OpenSID/OpenDK/wiki/Kelola-Data-Prosedur
 
 Regulasi       : https://github.com/OpenSID/OpenDK/wiki/Regulasi
 
