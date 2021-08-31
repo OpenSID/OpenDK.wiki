@@ -12,3 +12,7 @@ Menu keluarga di gunakan untuk menampilkan data kelurga seperti nama kepala kelu
 ![localhost 8000-opendkKeluarga(1)](https://user-images.githubusercontent.com/5483330/131307505-1952859b-eff7-4d90-ab83-77fbb8f4c8fe.png)
 
 Referensi:[Data keluarga]( https://github.com/OpenSID/OpenDK/wiki/Keluarga)
+
+Data kependudukan dan keluarga yang sudah di input akan muncul pada halaman depan website, cara menampilkan data di websitenya dengan memili statistik pada web pilih kependudukan, maka data kependudukan akan di tampilkan 
+
+![halaman web](https://user-images.githubusercontent.com/5483330/131445149-48735423-425c-459f-9a3c-8ceb1f423c52.jpg)
