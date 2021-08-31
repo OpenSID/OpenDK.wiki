@@ -1,4 +1,4 @@
-Prosedur merupakan .....
+Menu prosedur berfungsi untuk mengelola kumpulan data prosedur , mulai dari menyimpan prosedur, edit prosedur, lihat data prosedur dan hapus data prosedur dengan tampilan yang dinamis dan mudah di pahami .
 ## Melihat Data Prosedur
 1. login ke aplikasi OpenDK sebagai administrator
 2. klik menu utama informasi dan pilih sub menu prosedur maka anda akan melihat list informasi prosedur yang tersedia
