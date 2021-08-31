@@ -24,3 +24,8 @@ Menu Laporan APBDes di gunakan untuk menampilkan data laporan anggaran biaya des
 
 
 Referensi: [Laporan APBDes](https://github.com/OpenSID/OpenDK/wiki/Laporan-APBDes)
+
+
+Data Anggaran yang telah di input dapat di tampilkan pada halaman web site, untuk menampilkan data Anggaran pada website ,silakan pilih statistik kemudian pilih anggaran , maka data anggaran dapat di tampilkan.
+
+![anggaran dan relisasi](https://user-images.githubusercontent.com/5483330/131446957-f741843c-d50e-44d5-ae6b-4e0a2488ccb5.jpg)
