@@ -46,6 +46,9 @@ Setelah itu akan muncul formulir tambah data peserta bantuan, silakan masukan da
 ![form tambah peserta](https://user-images.githubusercontent.com/5483330/131211239-995bca3e-e0b9-4631-b655-3c29bf14e7cd.jpg)
 
 
+Data Program bantuan yang telah di input dapat di tampilkan pada halaman awal web site, untuk melihat data program bantuan silakan pilih statistik pada web kemudian pilih program bantuan. maka data program bantuan akan di tampilkan.
+
+![program bantuan](https://user-images.githubusercontent.com/5483330/131446404-11fb834c-49e0-4d5d-bfd9-cb587b90956c.jpg) 
 
 
 
