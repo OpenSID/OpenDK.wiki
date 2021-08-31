@@ -29,3 +29,9 @@ Data toilet dan snitasi di gunakan untuk menampilkan data jumlah toilet dan juml
 ![localhost 8000-opendkToilet Sanitasi(1)](https://user-images.githubusercontent.com/5483330/131309312-05b2423f-55bf-48d9-91ed-7a6bafd8edfb.png)
 
 Referensi: [Data Toilet Dan Sanitasi](https://github.com/OpenSID/OpenDK/wiki/Toilet-Dan-Sanitasi)
+
+
+Data Kesehatan yang telah di input dapat di tampilkan pada halaman depan website cara untuk menampilkan data kesehatan silakan untuk memilih statistik pada halaman web kemudian pilih kesehatan, maka data kesehatan dapat di tampilkan.
+
+![kesehatan](https://user-images.githubusercontent.com/5483330/131446088-6e84516e-b976-4f4d-8857-ab400b6ecd95.jpg)
+
