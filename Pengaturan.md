@@ -43,4 +43,8 @@ Menu grup pengguna di gunakan untuk menampilkan data nama admin dan kode admin, 
 Menu pengguna di gunakan untuk menampilkan data pengguna sepeti nama, alamat, status, dan lain sebagainya. Untuk melihat data pengguna silakan klik  link di bawah ini:
 
 [Pengguna]( https://github.com/OpenSID/OpenDK/wiki/Pengguna)
-## 9. Aplikasi:https://github.com/OpenSID/OpenDK/wiki/Aplikasi
+
+## 9. Aplikasi
+Menu aplikasi di gunakan untuk mengatur judul pada aplikasi. 
+
+Referensi: [Aplikasi](https://github.com/OpenSID/OpenDK/wiki/Aplikasi)
