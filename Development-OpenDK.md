@@ -3,6 +3,7 @@
 3. Buat dataabse
 4. Jalankan 
 ```
+composer install / composer update
 php artisan key:generate
 php artisan storage:link
 php artisan queue:listen
