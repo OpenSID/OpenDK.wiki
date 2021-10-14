@@ -4,9 +4,6 @@
 4. Jalankan 
 ```
 composer install / composer update
-php artisan key:generate
-php artisan storage:link
-php artisan migrate
-php artisan db:seed --class="ContohDatabaseSeeder"
+php artisan install:dev
 php artisan queue:listen
 ```
