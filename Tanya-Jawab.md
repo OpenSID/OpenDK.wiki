@@ -2,7 +2,8 @@
 
 ![error](https://user-images.githubusercontent.com/57283157/100545878-c6fbc400-3290-11eb-8037-5a0633d70386.JPG)
 
-**Solusi:** Kesalahan terjadi karena : 
+**Solusi:** <br/>
+Kesalahan terjadi karena : 
 1. `KD_DEFAULT_PROFIL` pd file `.env` tdk di isi dengan benar. OpenDK menggunakan kode kecamatan berdasarkan Permendagri 137 Tahun 2017, dan cara penulisannya adalah memisahkan setiap 2 digit dengan titik (.), contoh 73.71.02
 
 ![kode_wilayah](https://user-images.githubusercontent.com/57283157/100545982-543f1880-3291-11eb-8ec2-d643fe09af06.JPG)
@@ -15,7 +16,7 @@
 
 ![error](https://user-images.githubusercontent.com/57283157/137572712-ff5d746c-e2aa-4c26-82d4-f9a0c5aeeb0a.png)
 
-**Solusi:**
+**Solusi:** <br/>
 Jalankan ulang perintah berikut : 
 ```
 composer update
