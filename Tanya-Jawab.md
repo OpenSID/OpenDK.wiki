@@ -20,4 +20,4 @@ Jalankan ulang perintah berikut :
 ```
 composer update
 php artisan db:seed
-``
+```
