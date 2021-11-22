@@ -26,14 +26,14 @@ Tab baru akan terbuka menunjukkan editor cPanel.
 
 Ubah baris 24 dan 38 dari
 
-```
+```php
 require __DIR__.'/../vendor/autoload.php';
 ...
 ...
 $app = require_once __DIR__.'/../bootstrap/app.php';
 ```
 menjadi
-```
+```php
 require __DIR__.'/../opendk/vendor/autoload.php';
 ...
 ...
