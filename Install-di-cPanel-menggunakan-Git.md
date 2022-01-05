@@ -62,6 +62,7 @@ rm –rf public_html
 ln –s opendk/public public_html
 ```
 
+Catatan : untuk pengguna share hosting (cpanel) jika tidak dapat menghapus folder public_html silahkan jalankan perintah `mv public_html public_html_backup`
 
 
 
