@@ -14,10 +14,10 @@ Materi di tautan berikut menjelaskan cara membuat fork and pull request:
 
 Berikut ini adalah ringkasan langkah-langkah untuk membuat pull request, yang diambil dari kedua sumber di atas: 
 
-1. Di Github, buat fork dari https://github.com/OpenSID/OpenSID (lihat contoh di langkah _Fork an example repository_ di https://help.github.com/articles/fork-a-repo/
+1. Di Github, buat fork dari https://github.com/OpenSID/OpenDK (lihat contoh di langkah _Fork an example repository_ di https://help.github.com/articles/fork-a-repo/
 1. Di komputer anda, install Git (lihat _Step 1_ di https://help.github.com/articles/fork-a-repo/)
 1. Di komputer anda, buat clone dari fork yang telah anda buat (lihat _Step 2_ di https://help.github.com/articles/fork-a-repo/)
-1. Atur supaya clone anda bisa di-sinkron-kan dengan https://github.com/OpenSID/OpenSID (lihat _Step 3_ di di https://help.github.com/articles/fork-a-repo/)
+1. Atur supaya clone anda bisa di-sinkron-kan dengan https://github.com/OpenSID/OpenDK (lihat _Step 3_ di di https://help.github.com/articles/fork-a-repo/)
 1. Di komputer anda, memakai Git, buat branch dari _master_, khusus untuk perubahan yang akan dilakukan
 1. Lakukan perubahan di branch baru itu. Sesudah selesai, commit dan push ke repo fork anda di Github
 1. Di Github, pergi ke repo fork anda, pilih branch baru anda dan klik _New pull request_ (lihat langkah _Initiating the pull request_ di https://help.github.com/articles/using-pull-requests/)
