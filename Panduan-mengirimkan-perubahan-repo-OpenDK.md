@@ -5,7 +5,7 @@ Beberapa catatan:
 * anda perlu mengerti dan memakai Git
 * anda perlu membuat fork dari repository OpenSID
 * anda perlu mengirimkan perubahan script melalui pull request di Github
-* supaya mudah direview, batasi setiap pull request hanya untuk satu masalah atau issue
+* supaya mudah direview, batasi setiap pull request hanya untuk satu masalah atau issue (baca juga https://github.com/OpenSID/OpenDK/wiki/Cara-Ikut-Mengembangkan-OpenDK)
 
 Materi di tautan berikut menjelaskan cara membuat fork and pull request:
 
