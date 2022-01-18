@@ -22,3 +22,10 @@ Jalankan ulang perintah berikut :
 composer update
 php artisan db:seed
 ```
+
+## Tanya: Kenapa setiap melakukan impor atau sinkronisasi data tsb tidak masuk ke database???
+**Solusi:** <br/>
+Setelah melakukan impor atau sinkronisasi jalankan perintah berikut : 
+```
+php artisan queue:lsiten
+``` 
