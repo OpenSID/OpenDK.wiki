@@ -16,6 +16,15 @@ Berikut ini contoh data import yang di tampilkan pada halaman imunisasi
 
 ![contoh import imuniasi](https://user-images.githubusercontent.com/5483330/131238578-6807ea5f-f315-4fbc-9c6a-2565c732134a.jpg)
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data  Imunisasi tidak perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data Imunisasi
 
 Data imunisasi yang telah di import dapat di ubah kembali dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah seperti gambar di bawah:
