@@ -19,7 +19,7 @@ Berikut ini contoh data import yang di tampilkan pada halaman imunisasi
 **Catatan**
 ***
 
-jika data sudah selesai di import, tapi data  Imunisasi tidak perubahan atau penambahan, gunakan perintah berikut :
+jika data sudah selesai di import, tapi data Imunisasi tidak ada perubahan atau penambahan, gunakan perintah berikut :
 
 ```
 php artisan queue:listen
