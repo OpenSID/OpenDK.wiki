@@ -25,6 +25,15 @@ Data yang telah di import dapat di ubah kembali dengan cara pilih data yang akan
 
 Setelah itu akan muncul formulir ubah data epidemi penyakit, silakan masukan data yang akan di ubah kemudian klik tombol simpan untuk memproses data yang telah di ubah.
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Epidemi Penyakit tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Menghapus Data Epidemi Penyakit 
 
 Untuk menghapus data epidemi penyakit, silakan pilih data yang akan di ubah kemudian pilih tombol hapus, seperti pada gambar di bawah:
