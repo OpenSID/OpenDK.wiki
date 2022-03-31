@@ -16,6 +16,15 @@ Berikut ini adalah contoh data import yang di tampilkan pada halaman awal menu a
 
 ![contoh data ](https://user-images.githubusercontent.com/5483330/131235312-c1303c91-ed23-4fe2-a43a-332fd09f3bc5.jpg)
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Anggaran Dan Realisasi tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data Anggaran Dan Realisasi
 
 Data anggaran dan realisasi yang telah di import dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti gambar di bawah ini:
