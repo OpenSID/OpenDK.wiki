@@ -17,6 +17,15 @@ berikut ini merupakan contoh data hasil import yang di tampilkan pada halaman AK
 
 ![contoh data import aki](https://user-images.githubusercontent.com/5483330/131238402-2f1ecf17-2804-4793-afca-70a9620f5134.jpg)
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data  AKI Dan AKB tidak perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data Aki dan AKB 
 
 Data yng telah di import dapat di ubah dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah, seperti gambar di bawah:
