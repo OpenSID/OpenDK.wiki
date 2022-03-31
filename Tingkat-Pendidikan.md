@@ -16,6 +16,15 @@ Berikut ini merupakan contoh data import yang di tampilkan pada halaman tingkat 
 ![contoh tingkat pendidikan](https://user-images.githubusercontent.com/5483330/131295132-5139e92c-661c-4f42-858a-25067498ebf4.jpg)
 
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Tingkat Pendidikan tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data Tingkat Pendidikan
 
 Data import yang di tampilkan pada halaman tingkat pendidikan dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti gambar di bawah:
