@@ -16,6 +16,15 @@ Berikut Merupakan  contoh data import yang  di tampilkan pada halaman toilet dan
 
 ![contoh data toilet](https://user-images.githubusercontent.com/5483330/131287661-906b5842-1c93-495a-ba15-a9957859de4e.jpg)
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data  Toilet dan sanitasi tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 
 ## Mengubah Data Toilet Dan Sanitasi
 
