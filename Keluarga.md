@@ -15,10 +15,11 @@ setelah itu akan akan muncul halaman import keluarga , silakan telusuri dan pili
 
 ### Catatan
 
-jika data sudah selesai di import, tapi data penduduk tidak perubahan atau penambahan, gunakan perintah berikut :
+jika data sudah selesai di import, tapi data Keluarga tidak ada perubahan atau penambahan, gunakan perintah berikut :
 
-`php artisan queue:listen
-`
+```
+php artisan queue:listen
+``` 
 
 
 sumber : https://github.com/OpenSID/OpenDK/wiki/Tanya-Jawab#tanya-kenapa-setiap-melakukan-impor-atau-sinkronisasi-data-tsb-tidak-masuk-ke-database
