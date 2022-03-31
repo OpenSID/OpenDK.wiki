@@ -25,7 +25,7 @@
         * [Data Desa](https://github.com/OpenSID/OpenDK/wiki/Data-Desa)
     * [[kependudukan]]
         * [Penduduk](https://github.com/OpenSID/OpenDK/wiki/Penduduk)
-        * [keluarga](https://github.com/OpenSID/OpenDK/wiki/Keluarga)
+        * [Keluarga](https://github.com/OpenSID/OpenDK/wiki/Keluarga)
     * [[Kesehatan]]
        * [Aki Dan AKB ](https://github.com/OpenSID/OpenDK/wiki/Data-AKI-Dan-AKB)
        * [Imunisasi](https://github.com/OpenSID/OpenDK/wiki/Imunisasi)
