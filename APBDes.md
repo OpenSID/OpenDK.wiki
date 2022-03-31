@@ -16,6 +16,15 @@ Berikut ini merupakan contoh data import yang di tampilkan pada halaman APBDes
 
 ![contoh data apbdes](https://user-images.githubusercontent.com/5483330/131298372-76c1ccd6-0e8b-4b46-bf6c-21135a1fbabb.jpg)
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Imunisasi tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data APBDes
 
 Data import yang di tampilkan pada halaman APBDes dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti gambar di bawah:
