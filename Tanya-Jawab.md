@@ -27,5 +27,5 @@ php artisan db:seed
 **Solusi:** <br/>
 Setelah melakukan impor atau sinkronisasi jalankan perintah berikut : 
 ```
-php artisan queue:lsiten
+php artisan queue:listen
 ``` 
