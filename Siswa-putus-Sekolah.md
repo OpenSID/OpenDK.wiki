@@ -16,6 +16,16 @@ Berikut Merupakan contoh data import yang di tampilkan pada halaman siswa putus 
 
 ![contoh anak putus sekolah](https://user-images.githubusercontent.com/5483330/131296016-ba8751d8-9f9a-469a-b824-08ebfe92c433.jpg)
 
+
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Imunisasi tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data Siswa Putus Sekolah
 
 Data import yang yang di tampilkan pada halaman siswa putus sekolah apat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah,seperti gambar di bawah
