@@ -16,4 +16,10 @@ Berikut merupakan contoh data yang di tampilkan di halaman penduduk setelah di i
 
 ![contoh data import ](https://user-images.githubusercontent.com/5483330/131238292-6b46f4cd-a51d-47ed-aa93-2cf70036c5bc.jpg)
 
+### Catatan
 
+jika data sudah selesai di import, tapi data penduduk tidak perubahan atau penambahan, gunakan perintah berikut : 
+
+`php artisan queue:listen`
+
+sumber : https://github.com/OpenSID/OpenDK/wiki/Tanya-Jawab#tanya-kenapa-setiap-melakukan-impor-atau-sinkronisasi-data-tsb-tidak-masuk-ke-database
