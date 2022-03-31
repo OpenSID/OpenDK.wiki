@@ -16,5 +16,13 @@ Untuk menambah data potensi desa, silahkan klik tombol tambah potensi pada halam
 
 Silahkan isikan semua informasi yang dibutuhkan dan klik simpan untuk menyimpan data potensi.
 ## Mengubah Data Potensi
+untuk mengubah data potensi desa, silahkan klik tombol  **_ubah_**  pada halaman data potensi, setelah itu akan muncul form untuk mengubah data potensi seperti gambar dibawah ini.
+
+![potensidesa](https://user-images.githubusercontent.com/20056421/161072957-578a4d42-e970-45e8-914e-0e9d48a05505.jpg)
+
+Silahkan isikan semua informasi yang dibutuhkan dan klik simpan untuk menyimpan perubahan data potensi.
 
 ## Menghapus Data Potensi
+Untuk menghapus data potensi desa, silahkan klik tombol _**hapus**_. Setelah itu akan muncul notifikasi untuk menghapus. Klik hapus jika setuju untuk menghapus
+
+![potensidesahapus](https://user-images.githubusercontent.com/20056421/161073484-aac4a0ed-e31e-4ffc-b653-6a7fe02bdf52.jpg)
