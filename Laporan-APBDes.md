@@ -15,7 +15,16 @@ Setelah itu akan muncul formulir import laporan APBDes #1 sebelum klik tombol im
 
 Berikut ini merupakan contoh data import yang di tampilkan pada halaman Laporan APBDes
 
-![contoh data laporan apbdes](https://user-images.githubusercontent.com/5483330/131299507-264f1a8f-fccf-4070-87de-755644aac74e.jpg)
+![contoh data laporan apbdes](https://user-images.githubusercontent.com/5483330/131299507-264f1a8f-fccf-4070-87de-755644aac74e.jpg)\
+
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Laporan APBDes tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
 
 ## Menghapus Data Laporan APBDes
 
