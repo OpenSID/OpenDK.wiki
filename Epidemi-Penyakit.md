@@ -17,14 +17,6 @@ Berikut ini merupakan contoh data import epidemipenyakit yang di tampilkan pada 
 
 ![contoh epidemi penyakit](https://user-images.githubusercontent.com/5483330/131286872-a1a99ed1-d052-4944-bcfd-e0a9497f2d42.jpg)
 
-## Mengubah Data Epidemi Penyakit 
-
-Data yang telah di import dapat di ubah kembali dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah seperti gambar di bawah:
-
-![ubah epidemi](https://user-images.githubusercontent.com/5483330/131287149-e7950bad-4bc9-47a3-a0d3-e7397814fa0b.jpg)
-
-Setelah itu akan muncul formulir ubah data epidemi penyakit, silakan masukan data yang akan di ubah kemudian klik tombol simpan untuk memproses data yang telah di ubah.
-
 **Catatan**
 ***
 
@@ -33,6 +25,14 @@ jika data sudah selesai di import, tapi data Epidemi Penyakit tidak ada perubaha
 ```
 php artisan queue:listen
 ``` 
+
+## Mengubah Data Epidemi Penyakit 
+
+Data yang telah di import dapat di ubah kembali dengan cara pilih data yang akan di ubah, kemudian pilih tombol ubah seperti gambar di bawah:
+
+![ubah epidemi](https://user-images.githubusercontent.com/5483330/131287149-e7950bad-4bc9-47a3-a0d3-e7397814fa0b.jpg)
+
+Setelah itu akan muncul formulir ubah data epidemi penyakit, silakan masukan data yang akan di ubah kemudian klik tombol simpan untuk memproses data yang telah di ubah.
 
 ## Menghapus Data Epidemi Penyakit 
 
