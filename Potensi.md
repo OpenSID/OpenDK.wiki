@@ -25,4 +25,4 @@ Silahkan isikan semua informasi yang dibutuhkan dan klik simpan untuk menyimpan 
 ## Menghapus Data Potensi
 Untuk menghapus data potensi desa, silahkan klik tombol _**hapus**_. Setelah itu akan muncul notifikasi untuk menghapus. Klik hapus jika setuju untuk menghapus
 
-![potensidesahapus](https://user-images.githubusercontent.com/20056421/161073484-aac4a0ed-e31e-4ffc-b653-6a7fe02bdf52.jpg)
+![potensidesahapus](https://user-images.githubusercontent.com/20056421/161077454-4650f1e8-22c0-4242-85b7-48860aa2354f.jpg)
