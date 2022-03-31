@@ -17,6 +17,15 @@ Berikut ini merupakan contoh data import yang telah di tampilkan pada halaman fa
 ![contoh fasilitas paud](https://user-images.githubusercontent.com/5483330/131297186-90176243-c1df-4827-a3d7-7d66947ca74b.jpg)
 
 
+**Catatan**
+***
+
+jika data sudah selesai di import, tapi data Fasilitas tidak ada perubahan atau penambahan, gunakan perintah berikut :
+
+```
+php artisan queue:listen
+``` 
+
 ## Mengubah Data Fasilitas Paud 
 
 Data import yang telah di tampilkan pada halaman fasilitas paud dapat di ubah dengan cara pilih data yang akan di ubah kemudian pilih tombol ubah seperti pada gambar di bawah:
