@@ -22,3 +22,6 @@ Ubah config QUEUE_DRIVER=file menjadi QUEUE_DRIVER=database pada config `.env`
 Jalankan command queue listen untuk background job. Di terminal, proses ini akan jalan terus, kecuali dicancel.
 
 `php artisan queue:listen`
+
+## Update dari Opendk V.22.03 atau lebih lama ke versi v22.04
+jika melakukan update dari versi V.22.03 atau versi yang lebih lama ke versi V.22.04 . semua user role nya akan direset, untuk masuk sebagai super-admin gunakan user admin@mail.com
