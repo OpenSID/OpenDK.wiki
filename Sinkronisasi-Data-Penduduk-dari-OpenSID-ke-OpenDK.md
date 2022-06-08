@@ -4,32 +4,35 @@ Proses sinkronisasi ini akan otomatis menambah atau mengubah atau menghapus data
 Sinkronisasi ini bisa dilakukan secara rutin/berkala sesuai waktu yg dijadwalkan misalnya 2x seminggu ataupun setiap hari.
 
 **Persiapan (Dilakukan hanya di awal saja)**
+1. Buka Aplikasi OpenDK : 
+   - Klik menu Pengaturan > Pengguna
+   - Buat user baru dengan role Admin-desa
+     ![image](https://user-images.githubusercontent.com/20056421/172665013-8c82fddd-333a-4dde-b1f0-25559b0c6474.png)
+   - Klik simpan jika sudah selesai. Harap catat email dan passwordnya karena akan digunakan untuk melakukan pengaturan di OpenSID.
 
-1. Menu Pengaturan -> Aplikasi :
+2. Buka Aplikasi OpenSid :
+   - masuk ke menu **opendk > sinkronisasi**   
+     ![image](https://user-images.githubusercontent.com/20056421/172665578-9da4d976-8683-458e-a2ba-2a3682033f71.png)
+   - pilih tab **buat key**
+     ![image](https://user-images.githubusercontent.com/20056421/172666185-a4db2c90-f9fd-4d0a-8e06-627ec2cf8127.png)
+   - masukkan alamat aplikasi Opendk, email di opendk, dan password di opendk.
+   - klik buat key untuk meng-_generate _ key.
+   - jika benar, form **Api Opendk Key** akan terisi otomatis. jika salah akan muncul notifikasi 
+   - klik **Simpan Pengaturan** jika sudah selesai.
+   
+    ![image](https://user-images.githubusercontent.com/20056421/172666570-9602897a-c25c-46fc-9a26-0b71e0fa4c78.png)
 
-- Masukan alamat server OpenDK di kolom api_opendk_server
-- Masukan email login server OpenDK di kolom api_opendk_user
-- Masukan password login server OpenDK di kolom api_opendk_password
-![sinkronisasi_datapenduduk](https://user-images.githubusercontent.com/39736008/103152503-38a92e00-47bb-11eb-872a-109ec366c0ec.png)
+    ![image](https://user-images.githubusercontent.com/20056421/172666386-7a593f97-e722-4728-9cec-db8bc2b988b0.png)
+     notifikasi jika user yang dimasukkan salah
+ 
+**Melakukan Sinkronisasi**
+1. Buka Aplikasi OpenSid :
+   - Masuk ke menu **opendk > sinkronisasi**   
+   - pilih tab **OPENDK**
+   - klik kirim Data
+   ![image](https://user-images.githubusercontent.com/20056421/172667408-10299fac-6a26-40e5-904e-2a03d50e7f3d.png)
 
-2. Menu Pengaturan -> Database -> Export Database :
-
-- Klik tombol "Buat Key"
-- Klik tombol "Salin Key ke Clipboard"
-![sinkronisasi_datapenduduk2](https://user-images.githubusercontent.com/39736008/103152545-9d648880-47bb-11eb-8e23-d669a16ce0d9.png)
-
-3. Menu Pengaturan -> Aplikasi :
-
-- Tempatkan posisi kursor di kolom api_opendk_key, Klik mouse kanan, Pilih dan klik "Paste"
-
-**Sinkronisasi database (Dilakukan rutin/berkala)**
-
-Menu Pengaturan -> Database -> Export Database :
-- Klik tombol "Sinkronkan Database"
-- Tunggu sampai proses Sinkronisasi Database selesai. Proses ini bisa memakan waktu beberapa menit tergantung jumlah data penduduk
-![sinkronisasi_datapenduduk3](https://user-images.githubusercontent.com/39736008/103152560-b66d3980-47bb-11eb-8c46-da49bdbf1ddb.png)
-
-3. Di OpenDK
+2. Di OpenDK
 - Command queue listen untuk background sudah harus dijalankan.
 Buka Terminal bagi pengguna Linux atau Mac OS dan CMD bagi pengguna Windows -> Masuk Ke Directory/Folder tempat OpenDK diletakkan -> ketik:
 ```terminal
