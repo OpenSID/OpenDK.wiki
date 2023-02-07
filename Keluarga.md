@@ -22,6 +22,20 @@ php artisan queue:listen
 ``` 
 
 
+Setelah proses impor data berhasil dan sinkronisasi data selesai, data penduduk adan ditampilkan pada tabel seperti berikut:
+
+![Screenshot_11](https://user-images.githubusercontent.com/10582583/217152124-7db549c6-1f50-41a1-8b0b-b0abce8c6870.png)
+
+
 sumber : https://github.com/OpenSID/OpenDK/wiki/Tanya-Jawab#tanya-kenapa-setiap-melakukan-impor-atau-sinkronisasi-data-tsb-tidak-masuk-ke-database
 
 
+## Melihat Detail keluarga
+
+Untuk melihat salah satu detail keluarga, klik pada ikon mata warna kuning seperti berikut:
+
+![Screenshot_9](https://user-images.githubusercontent.com/10582583/217152304-8c9e22b7-16b4-442b-9508-cf2cb9321168.png)
+
+Kemudian anda akan dibawa ke halaman detail keluarga, seperti berikut:
+
+![Screenshot_10](https://user-images.githubusercontent.com/10582583/217152453-9625f751-abb8-4642-b45a-a95a43ecf3cb.png)
