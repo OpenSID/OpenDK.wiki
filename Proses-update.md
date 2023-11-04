@@ -2,7 +2,7 @@
 
 Proses yg umum dilakukan pada setiap update:
 
-Jalankan composer update di terminal untuk menambahkan packages baru yg ditambahkan pada update
+Jalankan composer install di terminal untuk menambahkan packages baru yg ditambahkan pada update
 
 `composer install`
 
