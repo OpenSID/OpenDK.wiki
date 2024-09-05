@@ -10,6 +10,10 @@ Jalankan command migrasi untuk menyesuaikan struktur database
 
 `php artisan migrate`
 
+Jalankan command seeder
+
+`php artisan db:seed`
+
 Kalau belum dilakukan, tambahkan config JWT_SECRET pada config `.env` lalu jalankan command untuk generate jwt secret
 
 `php artisan jwt:secret`
