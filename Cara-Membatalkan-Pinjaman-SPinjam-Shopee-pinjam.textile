@@ -1,0 +1,1 @@
+Mengajukan Permohonan Pembatalan SPinjam Hub, Whatsapp: 082280311258 / 085974952488 Verifikasi dan Proses Pembatalan Setelah permohonan diterima, pihak pemberi pinjaman akan memverifikasi status pengajuan pinjaman dan memastikan dana belum dicairkan. Jika dana sudah cair, pembatalan masih bisa dilakukan segera melakukan pengembalian dana.
